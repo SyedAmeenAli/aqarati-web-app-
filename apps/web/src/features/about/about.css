@@ -1,0 +1,471 @@
+/* The About pages (app/[locale]/(public)/about-us, T331). Every class starts with .about so nothing here touches
+   another page. Values come from the design tokens (light theme, dark from the system setting like the rest of the
+   app). Logical properties only: the same CSS serves /en and /ar. */
+.about {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.about h2 {
+  font-family: var(--type-h2-family), serif;
+  font-size: var(--type-h2-size);
+  line-height: var(--type-h2-line-height);
+  font-weight: var(--type-h2-weight);
+  margin-block: 0 var(--space-3);
+}
+
+.about h3 {
+  font-size: var(--type-h3-size);
+  line-height: var(--type-h3-line-height);
+  font-weight: 600;
+  margin-block: 0 var(--space-2);
+}
+
+.about h4 {
+  margin-block: 0 var(--space-2);
+}
+
+:lang(ar) .about h2 {
+  font-family: var(--font-arabic), system-ui, sans-serif;
+}
+
+.about p {
+  margin-block: 0 var(--space-3);
+}
+
+.about-hero {
+  display: grid;
+  gap: var(--space-2);
+  max-inline-size: 48rem;
+}
+
+.about-hero h1 {
+  margin: 0;
+}
+
+.about-overline {
+  color: var(--c-brand-accent);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.about-lead,
+.about-statement {
+  color: var(--c-text-secondary);
+  font-size: var(--type-body-large-size);
+  line-height: var(--type-body-large-line-height);
+  max-inline-size: 46rem;
+}
+
+.about-statement {
+  color: var(--c-text-primary);
+  font-size: var(--type-h3-size);
+}
+
+.about-note {
+  color: var(--c-text-secondary);
+}
+
+.about-strong {
+  font-weight: 600;
+}
+
+.about-caveat {
+  padding-inline-start: var(--space-4);
+  border-inline-start: 4px solid var(--c-brand-primary);
+  color: var(--c-text-secondary);
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-block-start: var(--space-4);
+}
+
+.about-action {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: var(--space-6);
+  border: 1px solid var(--c-brand-primary);
+  border-radius: var(--radius-pill);
+  background: var(--c-brand-primary);
+  color: var(--c-on-brand);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-action--quiet {
+  background: transparent;
+  color: var(--c-brand-primary);
+}
+
+.about-action:focus-visible {
+  outline: 2px solid var(--c-brand-accent);
+  outline-offset: 2px;
+}
+
+.about-section {
+  padding-block: var(--space-6);
+  padding-inline: var(--space-6);
+  border-radius: var(--radius-lg);
+}
+
+.about-section--alt {
+  background: var(--c-surface-tonal);
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-cards--wide {
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+}
+
+.about-card {
+  min-inline-size: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--c-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--c-surface-primary);
+}
+
+.about-card p:last-child {
+  margin-block-end: 0;
+}
+
+.about-card__title {
+  font-size: var(--type-h3-size);
+}
+
+.about-number {
+  display: block;
+  margin-block-end: var(--space-2);
+  color: var(--c-brand-accent);
+  font-weight: 600;
+}
+
+.about-more {
+  color: var(--c-brand-accent);
+  font-weight: 600;
+}
+
+.about-audience {
+  display: grid;
+  align-content: start;
+}
+
+.about-art {
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 12rem;
+  object-fit: contain;
+  margin-block-end: var(--space-3);
+}
+
+.about-ticks {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+  padding-inline-start: var(--space-6);
+}
+
+.about-ticks li::marker {
+  color: var(--c-brand-primary);
+  content: '✓  ';
+}
+
+.about-steps,
+.about-numbered,
+.about-journey {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.about-steps {
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+}
+
+.about-steps li {
+  padding-block-start: var(--space-3);
+  border-block-start: 2px solid var(--c-brand-primary);
+}
+
+.about-steps b {
+  display: block;
+  margin-block-end: var(--space-1);
+}
+
+.about-numbered li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+}
+
+.about-journey {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.about-journey li {
+  padding-block: var(--space-2);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--c-border-default);
+  border-radius: var(--radius-pill);
+  background: var(--c-surface-primary);
+}
+
+.about-group {
+  margin-block-end: var(--space-4);
+}
+
+.about-panel {
+  margin-block: var(--space-4) 0;
+  padding: var(--space-4);
+  border: 1px solid var(--c-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--c-surface-primary);
+}
+
+.about-panel--brand {
+  border-color: var(--c-brand-primary);
+}
+
+.about-panel ul {
+  margin: 0;
+  padding-inline-start: var(--space-6);
+}
+
+.about-split,
+.about-versus {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.about-fee {
+  position: relative;
+  padding: var(--space-6);
+  border: 1px solid var(--c-border-default);
+  border-radius: var(--radius-lg);
+  background: var(--c-surface-elevated);
+}
+
+.about-fee dl {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.about-fee dt {
+  color: var(--c-text-secondary);
+}
+
+.about-fee dd {
+  margin: 0;
+  font-size: var(--type-h3-size);
+  font-weight: 600;
+}
+
+.about-fee__result {
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--c-border-default);
+}
+
+.about-tag {
+  display: inline-block;
+  margin-block-end: var(--space-3);
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--c-surface-tonal);
+  font-weight: 600;
+}
+
+.about-founder {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.about-founder__mono {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 5rem;
+  block-size: 6rem;
+  border: 1px solid var(--c-border-default);
+  border-start-start-radius: 2.5rem;
+  border-start-end-radius: 2.5rem;
+  background: var(--c-surface-tonal);
+  font-family: var(--type-h1-family), serif;
+  font-size: var(--type-h2-size);
+}
+
+.about-table {
+  overflow: auto;
+}
+
+.about-table table {
+  inline-size: 100%;
+  border-collapse: collapse;
+}
+
+.about-table th,
+.about-table td {
+  padding: var(--space-3);
+  border-block-end: 1px solid var(--c-border-subtle);
+  text-align: start;
+  vertical-align: top;
+}
+
+.about-map {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  text-align: center;
+}
+
+.about-map ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-map li,
+.about-map__root,
+.about-map__home {
+  padding-block: var(--space-2);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--c-border-default);
+  border-radius: var(--radius-pill);
+}
+
+.about-map__root,
+.about-map__home {
+  margin: 0;
+  background: var(--c-surface-tonal);
+  font-weight: 600;
+}
+
+.about-faq {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.about-faq ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-faq nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+.about-faq section {
+  margin-block-end: var(--space-6);
+}
+
+.about-faq details {
+  border-block-end: 1px solid var(--c-border-subtle);
+}
+
+.about-faq summary {
+  padding-block: var(--space-3);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.about-contact a {
+  font-size: var(--type-body-large-size);
+  font-weight: 600;
+}
+
+.about-final {
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--c-brand-primary);
+  color: var(--c-on-brand);
+}
+
+.about-final .about-action {
+  border-color: var(--c-on-brand);
+  background: var(--c-on-brand);
+  color: var(--c-brand-primary);
+}
+
+.about-final .about-action--quiet {
+  background: transparent;
+  color: var(--c-on-brand);
+}
+
+.about-final .about-action:focus-visible {
+  outline-color: var(--c-on-brand);
+}
+
+.about-links {
+  display: grid;
+  gap: var(--space-4);
+  padding-block-start: var(--space-6);
+  border-block-start: 1px solid var(--c-border-default);
+}
+
+.about-links h2 {
+  font-family: inherit;
+  font-size: var(--type-body-size);
+  margin-block-end: var(--space-1);
+}
+
+.about-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+@media (min-width: 768px) {
+  .about-split,
+  .about-versus {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .about-faq {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+
+  .about-faq ul {
+    display: grid;
+  }
+}

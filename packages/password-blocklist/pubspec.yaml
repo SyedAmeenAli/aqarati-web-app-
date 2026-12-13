@@ -1,0 +1,21 @@
+name: aqarati_password_blocklist
+description: The 10,000 most common passwords and a case-insensitive checker, shared by the Aqarati clients.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  crypto: 3.0.8
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/common-passwords.txt

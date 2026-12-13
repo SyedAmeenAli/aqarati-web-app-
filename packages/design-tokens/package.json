@@ -1,0 +1,15 @@
+{
+  "name": "@aqarati/design-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Aqarati design tokens: one tokens.json generating Dart and CSS outputs.",
+  "scripts": {
+    "build": "style-dictionary build --config style-dictionary.config.mjs",
+    "contrast": "node scripts/contrast-check.mjs",
+    "test": "node --test test/css.test.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "5.8.0"
+  }
+}

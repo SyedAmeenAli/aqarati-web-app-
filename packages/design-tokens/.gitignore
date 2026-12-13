@@ -1,0 +1,2 @@
+# Library package: consuming apps own the lock file.
+pubspec.lock

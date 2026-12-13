@@ -1,0 +1,3167 @@
+{
+  "meta": {
+    "title": "Aqarati",
+    "description": "Verified real estate in Oman. Every listing is reviewed before it goes live."
+  },
+  "header": {
+    "brand": "Aqarati",
+    "skipToContent": "Skip to content",
+    "otherLanguage": "العربية"
+  },
+  "shell": {
+    "mainNav": "Main",
+    "properties": "Properties",
+    "development": "Development & Building",
+    "maintenance": "Maintenance",
+    "brokers": "Brokers",
+    "menu": "Menu",
+    "search": "Search properties",
+    "searchButton": "Search",
+    "signIn": "Sign in",
+    "accountMenu": "Your account",
+    "account": "Account",
+    "signOut": "Sign out",
+    "quickLinks": "Quick links",
+    "home": "Home",
+    "explore": "Explore",
+    "activity": "Activity",
+    "accountTab": "Account",
+    "footerNav": "Site links",
+    "about": "About us",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "language": "Language",
+    "tagline": "Verified real estate in Oman. Every listing is reviewed before it goes live.",
+    "storageNoticeLabel": "Storage notice",
+    "storageNotice": "Aqarati keeps only what the site needs to work: your language and, when you sign in, your session. No tracking.",
+    "close": "Close",
+    "createAccount": "Create account",
+    "buy": "Buy",
+    "rent": "Rent",
+    "developments": "Developments",
+    "professionals": "Professionals",
+    "services": "Services",
+    "exploreHeading": "Explore",
+    "companyHeading": "Company"
+  },
+  "landing": {
+    "title": "Oman’s Premier Real Estate Platform",
+    "body": "Our team reviews every listing, profile and business before it goes live.",
+    "lead": "Discover, invest and build with trusted professionals across Oman.",
+    "searchLabel": "Search properties",
+    "searchPlaceholder": "Area, wilayat or keyword",
+    "searchButton": "Search",
+    "marketsTitle": "Browse by market",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "agriculture": "Agriculture",
+    "industrial": "Industrial",
+    "servicesTitle": "Services",
+    "development": "Development & Building",
+    "developmentLine": "Explore developer projects",
+    "maintenance": "Maintenance Services",
+    "maintenanceLine": "Repairs and home services",
+    "broker": "Aqarati Broker",
+    "brokerLine": "Sell with Aqarati’s own brokers",
+    "loan": "Loan Calculator",
+    "loanLine": "Estimate your payments",
+    "latestTitle": "Latest properties",
+    "seeAll": "See all listings",
+    "eyebrow": "Real estate in Oman",
+    "popular": "Popular",
+    "residentialLine": "Villas, apartments & family homes",
+    "commercialLine": "Offices, retail & business spaces",
+    "agricultureLine": "Farms and agricultural land",
+    "industrialLine": "Warehouses and industrial plots",
+    "loanBody": "Estimate your financing and monthly payments instantly.",
+    "loanCta": "Calculate now",
+    "trust": "Our team reviews every listing, profile and business before it goes live.",
+    "land": "Land & Plots",
+    "landLine": "Investment & development land",
+    "farm": "Farms & Retreats",
+    "farmLine": "Farmhouses & rural retreats",
+    "factListings": "Verified listings",
+    "factListingsLine": "Reviewed before going live",
+    "factPros": "Trusted professionals",
+    "factProsLine": "Brokers, developers & firms",
+    "factDev": "Developments",
+    "factDevLine": "Projects across Oman",
+    "factMaint": "Maintenance",
+    "factMaintLine": "Book home services",
+    "factLang": "Arabic & English",
+    "factLangLine": "Fully bilingual",
+    "exploreMarkets": "Explore all markets",
+    "filters": "All filters",
+    "searchAll": "All",
+    "anyPlace": "All Oman"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The link may be wrong, or the page is no longer available.",
+    "home": "Go to the home page"
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "We could not load this page. Try again in a moment.",
+    "requestId": "Request ID",
+    "retry": "Try again",
+    "home": "Go to the home page"
+  },
+  "cards": {
+    "verified": "Verified",
+    "aqaratiBroker": "Aqarati Broker",
+    "featured": "Featured",
+    "forSale": "For sale",
+    "forRent": "For rent",
+    "invest": "Investment",
+    "bedrooms": "Bedrooms",
+    "builtUp": "Built-up area",
+    "sqm": "{count} m²",
+    "bathrooms": "Bathrooms",
+    "representativeImage": "Representative image",
+    "noPhoto": "No photo yet",
+    "rating": "Rated {rating} out of 5",
+    "reviews": "Reviews: {count}",
+    "pagination": "Pages",
+    "previous": "Previous page",
+    "next": "Next page",
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "New listings are reviewed every day.",
+    "goneTitle": "This listing is no longer available",
+    "goneBody": "It has expired or was taken down.",
+    "goneLink": "See similar listings"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "subtitle": "Sign in with your Aqarati account.",
+    "email": "Email",
+    "password": "Password",
+    "keepSignedIn": "Keep me signed in on this device",
+    "keepSignedInHint": "Leave this off on a shared computer: you are signed out when you close the tab.",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "required": "Enter your email and password.",
+    "errors": {
+      "invalidCredentials": "Email or password is incorrect.",
+      "tooManyRequests": "Too many attempts. Try again later.",
+      "network": "No connection. Check your internet and try again.",
+      "generic": "Something went wrong. Try again.",
+      "unavailable": "Sign-in is not available right now. Try again later."
+    },
+    "reasons": {
+      "signInAgain": "Please sign in again.",
+      "revoked": "You were signed out on all devices. Sign in again to continue.",
+      "signedOut": "You have signed out.",
+      "idle": "You were signed out after a time without activity.",
+      "deleted": "Your account is closed."
+    },
+    "createAccount": "Create an account",
+    "forgot": "Forgot your password?",
+    "social": {
+      "or": "OR CONTINUE WITH",
+      "google": "Continue with Google",
+      "apple": "Continue with Apple",
+      "linkExisting": "You already have an account with this email. Sign in with your password once to link {provider}.",
+      "linkFailed": "You're signed in, but {provider} couldn't be linked this time.",
+      "unavailable": "Sign-in with {provider} isn't available right now. Try again later, or sign in with your email and password.",
+      "continue": "Continue"
+    }
+  },
+  "session": {
+    "loading": "Loading your account…",
+    "retryTitle": "We could not load your account",
+    "retryBody": "Check your connection and try again.",
+    "retry": "Try again",
+    "signOut": "Sign out",
+    "finishPhoneVerificationTitle": "Finish phone verification in the app",
+    "finishPhoneVerificationBody": "Your account is waiting for the code we sent to your phone. Finish in the Aqarati app, or verify your phone here.",
+    "accountLockedTitle": "Your account is locked",
+    "accountLockedBody": "Contact Aqarati support to unlock it.",
+    "reloadBody": "A new version of Aqarati is available.",
+    "reload": "Reload",
+    "verifyPhone": "Verify your phone"
+  },
+  "account": {
+    "title": "Your account",
+    "roles": "Roles",
+    "roleNames": {
+      "buyer": "Buyer",
+      "seller": "Seller",
+      "professional": "Professional",
+      "provider": "Service provider",
+      "admin": "Staff"
+    },
+    "notices": {
+      "businessOnly": "The business workspace opens once one of your business accounts is approved.",
+      "switchWorkspace": "Your business workspace is not active. Switch to it in the Aqarati app.",
+      "phoneChanged": "Your number is changed."
+    },
+    "profileTitle": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "phoneNotSet": "Not set",
+    "phoneChange": "Change",
+    "editName": "Edit your name",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "saved": "Saved.",
+    "languageTitle": "Language",
+    "languageHint": "The site and your emails and notifications use this language.",
+    "notificationsLink": "Notification preferences",
+    "sessionTitle": "Sign-in and security",
+    "logOutAll": "Log out of all devices",
+    "logOutAllTitle": "Log out of all devices?",
+    "logOutAllBody": "This signs you out on every device, including this one.",
+    "deleteAccount": "Delete account",
+    "problems": {
+      "network": "No connection. Check your internet and try again.",
+      "rateLimited": "Too many attempts. Try again in a few minutes.",
+      "generic": "Something went wrong. Try again."
+    },
+    "appearanceTitle": "Appearance",
+    "appearanceHint": "Make the site easier to read.",
+    "textSize": "Text size",
+    "textStandard": "Standard",
+    "textLarge": "Large",
+    "textLarger": "Larger",
+    "reduceMotion": "Reduce motion",
+    "reduceMotionHint": "Turns off slides, fades and animated effects.",
+    "deviceOnly": "These choices stay on this device only.",
+    "settingsNav": "Settings",
+    "navProfile": "Profile",
+    "navLanguage": "Language",
+    "navAppearance": "Appearance",
+    "navNotifications": "Notifications",
+    "navSecurity": "Sign-in and security"
+  },
+  "workspace": {
+    "title": "Business workspace",
+    "body": "Manage your listings, projects and bookings in the Aqarati app.",
+    "navLabel": "Workspace",
+    "nav": {
+      "listings": "Listings",
+      "projects": "Projects",
+      "bookings": "Bookings",
+      "engagements": "Engagements",
+      "profile": "Profile"
+    },
+    "stages": {
+      "live": "Live",
+      "inReview": "In review",
+      "draft": "Draft",
+      "needsChanges": "Needs changes",
+      "refused": "Refused",
+      "hidden": "Hidden",
+      "sold": "Sold",
+      "rented": "Rented",
+      "withdrawn": "Withdrawn",
+      "expired": "Expired"
+    },
+    "listings": {
+      "title": "My listings",
+      "subtitle": "Everything you have listed, and what to do next.",
+      "filtersLabel": "Filter by state",
+      "filters": {
+        "all": "All",
+        "pending": "In review",
+        "live": "Live",
+        "changes": "Changes pending",
+        "needs_changes": "Needs changes",
+        "rejected": "Refused",
+        "expired": "Expired",
+        "hidden": "Hidden"
+      },
+      "caption": "Your listings, newest first",
+      "columns": {
+        "cover": "Photo",
+        "title": "Listing",
+        "type": "Type",
+        "price": "Price",
+        "state": "State",
+        "changes": "Changes",
+        "expires": "Expires",
+        "leads": "Leads (30 days)"
+      },
+      "noPhoto": "No photo yet",
+      "changeInReview": "Change in review",
+      "changeRefused": "Change not approved",
+      "none": "None",
+      "expiresOn": "Expires {date}",
+      "expiredOn": "Expired {date}",
+      "leads": "Leads in 30 days: {count}",
+      "loading": "Loading…",
+      "emptyTitle": "No listings yet",
+      "emptyBody": "Listings you add here or in the Aqarati app appear here with their state and what to do next.",
+      "emptyFilterTitle": "Nothing here",
+      "emptyFilterBody": "None of your listings is in this state.",
+      "notFoundYet": "None of the listings read so far is in this state. Load more to look further.",
+      "loadError": "Your listings could not be loaded",
+      "loadErrorBody": "Check your connection and try again.",
+      "retry": "Try again",
+      "loadMore": "Load more",
+      "moreError": "More listings could not be loaded",
+      "refreshError": "The list could not be refreshed"
+    },
+    "manage": {
+      "back": "Back to my listings",
+      "title": "Manage listing",
+      "details": "Listing details",
+      "state": "State",
+      "price": "Price",
+      "type": "Type",
+      "location": "Location",
+      "unitRef": "Your reference",
+      "viewPublic": "Open the public page",
+      "reasonTitle": "Reviewer's reason",
+      "documentsTitle": "Refused documents",
+      "changeInReview": "A change is in review. Buyers see the live version until it is approved.",
+      "changeRefused": "Your last change was not approved. The live version stays as it is.",
+      "saleAwaiting": "Waiting for Aqarati to confirm the sale",
+      "saleConfirmed": "Sale confirmed at {price}",
+      "actions": "Actions",
+      "inReviewNote": "Actions return once the review is done.",
+      "noActions": "There is nothing to do on this listing now.",
+      "edit": "Edit",
+      "availability": "Availability",
+      "markAs": "Mark as…",
+      "renew": "Renew",
+      "resubmit": "Resubmit",
+      "markAsTitle": "Mark this listing as",
+      "targets": {
+        "sold": "Sold",
+        "rented": "Rented",
+        "withdrawn": "Withdrawn"
+      },
+      "markConfirmBody": "The listing leaves search at once. This cannot be undone.",
+      "salePriceLabel": "Agreed price (OMR)",
+      "salePriceHelp": "Aqarati confirms the sale and the price.",
+      "salePriceInvalid": "Enter the agreed price in OMR, for example 185000.000.",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "marked": {
+        "sold": "Marked as sold",
+        "rented": "Marked as rented",
+        "withdrawn": "Marked as withdrawn"
+      },
+      "renewTitle": "Renew this listing?",
+      "renewBody": "It stays up for 90 days from today.",
+      "renewed": "Renewed until {date}",
+      "renewedNoDate": "Renewed",
+      "resubmitNote": "Fix what the reviewer asked for, then resubmit. The listing goes back to review.",
+      "resubmitDocsNeeded": "Replace every refused document first (in the Aqarati app for now).",
+      "backInReview": "Back in review",
+      "sending": "Sending…",
+      "loading": "Loading…",
+      "notAvailable": "This listing is not available",
+      "notAvailableBody": "It may have been removed, or it is not one of yours.",
+      "loadError": "This listing could not be loaded",
+      "retry": "Try again",
+      "problems": {
+        "network": "We could not reach Aqarati. Check your connection and try again.",
+        "rateLimited": "Too many changes in a short time. Try again in a few minutes.",
+        "notEditable": "This listing cannot be changed now.",
+        "stale": "This listing changed elsewhere. It has been read again; check it and try once more.",
+        "notRenewable": "This listing cannot be renewed now.",
+        "documentsIncomplete": "Replace every refused document first",
+        "generic": "Something went wrong. Try again."
+      }
+    },
+    "availability": {
+      "back": "Back to the listing",
+      "title": "Viewing times",
+      "intro": "Times when buyers can book a viewing of this listing, in Muscat time.",
+      "aheadNote": "You can add times up to 60 days ahead.",
+      "notLive": "Only a live listing can take viewing times.",
+      "loadError": "We could not load the viewing times",
+      "retry": "Try again",
+      "loading": "Loading…",
+      "free": "Free",
+      "booked": "Booked",
+      "removeSlot": "Remove {day}, {time}",
+      "removeTitle": "Remove this time?",
+      "removeBody": "Buyers will no longer be able to book {day}, {time}.",
+      "removeConfirm": "Remove time",
+      "removeKeep": "Keep time",
+      "removed": "Time removed",
+      "hadViewing": "This time had a viewing, so it cannot be removed.",
+      "gone": "This time was already removed.",
+      "removeFailed": "We could not remove this time. Try again.",
+      "add": "Add times",
+      "day": "Day",
+      "start": "Start time",
+      "length": "Length",
+      "minutes": "{minutes} min",
+      "inRow": "Times in a row",
+      "repeat": "Repeat every week",
+      "repeatOn": "On these days",
+      "weeks": "For how many weeks",
+      "summary": "Times to add: {count}",
+      "cancel": "Cancel",
+      "sending": "Sending…",
+      "added": "Times added: {count}",
+      "problems": {
+        "empty": "Choose at least one day to repeat on.",
+        "tooMany": "Up to 60 at a time. Choose fewer days, weeks or times in a row.",
+        "selfOverlap": "Some of these times overlap each other. Choose fewer times in a row.",
+        "inPast": "Some times have already started. Choose a later time.",
+        "tooFar": "Times can be at most 60 days ahead.",
+        "overlap": "Some times overlap existing ones. Nothing was added.",
+        "notLive": "Only a live listing can take viewing times.",
+        "invalid": "These times could not be added. Check them and try again.",
+        "rateLimited": "Too many tries. Try again in a few minutes.",
+        "unknown": "We could not reach Aqarati. Try again; nothing is added twice.",
+        "failed": "We could not add these times. Try again."
+      },
+      "requestsTitle": "Viewing requests",
+      "requestsEmpty": "No viewing requests are waiting for this listing.",
+      "requestsError": "We could not load the viewing requests.",
+      "requestLine": "{time} · {name}"
+    },
+    "brokerPage": "Open your public broker page",
+    "common": {
+      "loading": "Loading…",
+      "loadError": "This could not be loaded. Check your connection and try again.",
+      "retry": "Try again",
+      "loadMore": "Load more",
+      "moreError": "More could not be loaded",
+      "emptyFilterTitle": "Nothing in this state",
+      "none": "None",
+      "filtersLabel": "Filter by state",
+      "actions": "Actions",
+      "noActions": "There is nothing to do here now.",
+      "keep": "Not now",
+      "sending": "Sending…",
+      "unknownState": "Unknown",
+      "problems": {
+        "changed": "This changed in the meantime. It has been refreshed; check it and try again.",
+        "forbidden": "Your account cannot do this.",
+        "gone": "This is no longer available.",
+        "network": "No answer from Aqarati. Check your connection and try again.",
+        "rateLimited": "Too many attempts. Wait a moment and try again.",
+        "generic": "Something went wrong. Try again."
+      }
+    },
+    "engagements": {
+      "title": "Engagements",
+      "subtitle": "Clients who asked to confirm they worked with your company.",
+      "filters": {
+        "all": "All",
+        "requested": "Waiting for you",
+        "confirmed": "Confirmed",
+        "declined": "Declined",
+        "cancelled": "Cancelled",
+        "expired": "Expired"
+      },
+      "states": {
+        "requested": "Requested",
+        "confirmed": "Confirmed",
+        "declined": "Declined",
+        "cancelled": "Cancelled",
+        "expired": "Expired"
+      },
+      "caption": "Your company's engagements, newest first",
+      "columns": {
+        "client": "Client",
+        "requested": "Requested on",
+        "state": "State",
+        "next": "Until"
+      },
+      "emptyTitle": "No engagements yet",
+      "emptyBody": "When a client asks you to confirm an engagement, it appears here.",
+      "expiresOn": "Answer by {date}",
+      "reviewUntil": "Reviews until {date}",
+      "detailTitle": "Engagement",
+      "back": "Back to engagements",
+      "notAvailable": "This engagement is not available",
+      "notAvailableBody": "It is not one of your engagements, or it was removed.",
+      "professional": "Company",
+      "client": "Client",
+      "requestedOn": "Requested on",
+      "expires": "Answer by",
+      "confirmedOn": "Confirmed on",
+      "reviewUntilLabel": "The client can review until",
+      "note": "Note from the client",
+      "actions": {
+        "confirm": "Confirm",
+        "decline": "Decline",
+        "cancel": "Cancel request"
+      },
+      "ask": {
+        "confirm": "Confirm this engagement?",
+        "decline": "Decline this engagement? This cannot be undone.",
+        "cancel": "Cancel this request? This cannot be undone."
+      },
+      "done": {
+        "confirm": "Engagement confirmed",
+        "decline": "Engagement declined",
+        "cancel": "Request cancelled"
+      }
+    },
+    "bookings": {
+      "title": "Bookings",
+      "subtitle": "Maintenance bookings for your company, upcoming dates first.",
+      "filters": {
+        "all": "All",
+        "requested": "New requests",
+        "confirmed": "Confirmed",
+        "completed": "Completed",
+        "declined": "Declined",
+        "cancelled": "Cancelled"
+      },
+      "states": {
+        "requested": "Requested",
+        "confirmed": "Confirmed",
+        "completed": "Completed",
+        "declined": "Declined",
+        "cancelled": "Cancelled"
+      },
+      "caption": "Your company's bookings, upcoming first",
+      "columns": {
+        "requester": "Customer",
+        "service": "Service",
+        "when": "Date",
+        "state": "State"
+      },
+      "windows": {
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening"
+      },
+      "emptyTitle": "No bookings yet",
+      "emptyBody": "Bookings customers make with your company appear here.",
+      "detailTitle": "Booking",
+      "back": "Back to bookings",
+      "notAvailable": "This booking is not available",
+      "notAvailableBody": "It is not one of your bookings, or it was removed.",
+      "provider": "Company",
+      "cancelledBy": "Cancelled by",
+      "actors": {
+        "requester": "The customer",
+        "provider": "The company",
+        "system": "Aqarati"
+      },
+      "notes": "Notes from the customer",
+      "actions": {
+        "confirm": "Confirm",
+        "decline": "Decline",
+        "complete": "Mark as completed",
+        "cancel": "Cancel booking"
+      },
+      "ask": {
+        "confirm": "Confirm this booking?",
+        "decline": "Decline this booking? This cannot be undone.",
+        "complete": "Mark this booking as completed?",
+        "cancel": "Cancel this booking? This cannot be undone."
+      },
+      "done": {
+        "confirm": "Booking confirmed",
+        "decline": "Booking declined",
+        "complete": "Booking completed",
+        "cancel": "Booking cancelled"
+      },
+      "amountLabel": "Amount the customer paid (OMR, optional)",
+      "amountHelp": "Up to three decimals, for example 25.500.",
+      "amountInvalid": "Enter an amount of 0 or more with up to three decimals."
+    },
+    "projects": {
+      "title": "My projects",
+      "subtitle": "Your development projects and their review state.",
+      "developersOnly": "Projects are for development companies.",
+      "add": "Add a project",
+      "filters": {
+        "all": "All",
+        "pending": "In review",
+        "approved": "Live",
+        "changes": "Changes pending",
+        "resubmission_required": "Needs changes",
+        "rejected": "Refused",
+        "hidden": "Hidden"
+      },
+      "caption": "Your projects, newest first",
+      "columns": {
+        "name": "Project",
+        "type": "Type",
+        "place": "Place",
+        "state": "State",
+        "changes": "Changes"
+      },
+      "changeInReview": "Change in review",
+      "emptyTitle": "No projects yet",
+      "emptyBody": "Add a project: it is visible to customers after review.",
+      "roleNotApproved": "Your company is not approved for projects yet.",
+      "verificationLink": "See your verification status",
+      "back": "Back to my projects",
+      "newTitle": "New project",
+      "editTitle": "Edit project",
+      "notAvailable": "This project is not available",
+      "created": "Project sent for review",
+      "changeSent": "Change sent for review",
+      "visibleAfterReview": "Visible after review. Customers see the approved version until then.",
+      "reviewNote": "Every project detail is checked by our team: it is visible after review.",
+      "locked": "This project cannot be changed now: it is hidden, or a change is already in review.",
+      "nothingChanged": "Nothing was changed.",
+      "send": "Send for review",
+      "sendProblems": {
+        "roleNotApproved": "Your company is not approved for projects yet.",
+        "forbidden": "Your account cannot change projects.",
+        "gone": "This project is no longer available.",
+        "stale": "This project changed elsewhere. It has been read again; check it and try once more.",
+        "notEditable": "This project cannot be changed now.",
+        "rateLimited": "Too many attempts. Wait a moment and try again.",
+        "network": "No answer from Aqarati. Check your connection and try again."
+      },
+      "problems": {
+        "missing": "This is needed.",
+        "tooShort": "Too short.",
+        "tooLong": "Too long.",
+        "invalid": "Enter a whole number.",
+        "outOfRange": "This value is out of range."
+      },
+      "form": {
+        "name": "Project name",
+        "type": "Property type",
+        "choose": "Choose…",
+        "optional": "{label} (optional)",
+        "bedrooms": "Bedrooms",
+        "bathrooms": "Bathrooms",
+        "land_sqm": "Land area (m²)",
+        "area_sqm": "Built-up area (m²)",
+        "place": "Place",
+        "placesError": "The places could not be loaded. Reload the page to try again.",
+        "governorate": "Governorate",
+        "wilayat": "Wilayat",
+        "area": "Area",
+        "areaNone": "No area",
+        "pin": "Location on the map",
+        "lat": "Latitude",
+        "lng": "Longitude",
+        "mapLabel": "Map of the location",
+        "mapHint": "Click the map to place the pin, or type the coordinates."
+      }
+    },
+    "profile": {
+      "title": "Company profile",
+      "noCompany": "Your account has no company profile to manage.",
+      "verification": {
+        "draft": "Draft",
+        "pending_verification": "In review",
+        "resubmission_required": "Needs changes",
+        "approved": "Verified",
+        "rejected": "Refused",
+        "suspended": "Suspended"
+      },
+      "pendingFields": "Changes go live after review: {fields}. Customers see the current details until then.",
+      "pendingGeneric": "Changes go live after review. Customers see the current details until then.",
+      "ownerOnly": "Only the company's owner can change its profile.",
+      "problems": {
+        "stale": "The profile changed elsewhere. The latest version is shown and what you typed is kept; check it and save again.",
+        "ownerOnly": "Only the company's owner can change its profile.",
+        "gone": "This company profile is not available.",
+        "rateLimited": "Too many attempts. Wait a moment and try again.",
+        "network": "No answer from Aqarati. Check your connection and try again."
+      },
+      "saved": "Saved. It is live now.",
+      "inReview": "Changes go live after review. The current details stay until then.",
+      "fields": {
+        "name": "Company name",
+        "cr_number": "CR number",
+        "licence_number": "Licence number",
+        "address": "Address",
+        "hq_location": "Office pin",
+        "bio": "Bio",
+        "about_us": "About us",
+        "contact_hours": "Contact hours",
+        "logo": "Logo",
+        "service_type": "Service type",
+        "service_categories": "Service categories",
+        "service_area_wilayat_ids": "Service area"
+      },
+      "notProvided": "Not provided",
+      "liveTitle": "What customers see now",
+      "logoTitle": "Logo",
+      "logoAlt": "Your company's logo",
+      "noLogo": "No logo yet.",
+      "logoPick": "Choose a logo",
+      "logoHelp": "One JPEG or PNG image, at most 5 MB. It goes live after review.",
+      "logoProblems": {
+        "type": "Choose a JPEG or PNG image.",
+        "size": "This image is over 5 MB."
+      },
+      "logoPreview": "Preview of the new logo",
+      "logoSend": "Send logo for review",
+      "aboutTitle": "About the company",
+      "aboutNote": "Your bio, about us and contact hours go live as soon as you save them.",
+      "problemTexts": {
+        "missing": "This is needed.",
+        "tooShort": "Too short.",
+        "tooLong": "Too long.",
+        "tooMany": "Too many chosen.",
+        "invalid": "Check the format.",
+        "outOfRange": "This must be inside Oman."
+      },
+      "days": {
+        "sun": "Sunday",
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday"
+      },
+      "opens": "Opens",
+      "closes": "Closes",
+      "hoursInvalid": "The closing time must be after the opening time.",
+      "saveAbout": "Save",
+      "detailsTitle": "Company details",
+      "reviewNote": "These details are checked by our team: they go live after review.",
+      "place": {
+        "governorate": "Governorate",
+        "wilayat": "Wilayat",
+        "area": "Area",
+        "choose": "Choose…",
+        "areaNone": "No area",
+        "line": "Street and building"
+      },
+      "sendForReview": "Send for review",
+      "pinTitle": "Office location",
+      "pin": {
+        "lat": "Latitude",
+        "lng": "Longitude",
+        "mapLabel": "Map of the office",
+        "mapHint": "Click the map to place the pin, or type the coordinates."
+      },
+      "servicesTitle": "Services and area",
+      "categoriesProblem": "Choose 1 to 4 categories.",
+      "areaProblem": "Choose at least one wilayat."
+    },
+    "listingForm": {
+      "newTitle": "New listing",
+      "editTitle": "Edit listing",
+      "back": "Back to my listings",
+      "newListing": "New listing",
+      "progressLabel": "Steps",
+      "stepOf": "Step {current} of {total}",
+      "stages": {
+        "type": "Type",
+        "details": "Details",
+        "location": "Location",
+        "deed": "Deed",
+        "documents": "Documents",
+        "identity": "Identity",
+        "fee": "Fee",
+        "review": "Review"
+      },
+      "headings": {
+        "type": "What are you listing?",
+        "details": "Describe it",
+        "location": "Where is it?",
+        "deed": "The title deed",
+        "documents": "Your documents",
+        "identity": "Your photo ID",
+        "fee": "The fee",
+        "review": "Check and send"
+      },
+      "next": "Next",
+      "previous": "Back",
+      "submit": "Send for review",
+      "sending": "Sending…",
+      "startOver": "Start over",
+      "startOverTitle": "Start over?",
+      "startOverBody": "This clears everything you typed for this listing.",
+      "startOverKeep": "Keep my listing",
+      "draftNote": "What you type stays in this browser for 7 days. The deed number and the documents do not.",
+      "draftRestored": "We restored what you typed. Enter the deed number again and add your documents.",
+      "listedAs": "List as",
+      "via": {
+        "agent": "Agent",
+        "aqarati_broker": "Aqarati Broker"
+      },
+      "category": "Market",
+      "listingType": "Deal",
+      "propertyType": "Property type",
+      "dealHint": "Choose a market first.",
+      "typeHint": "Choose a market and a deal first.",
+      "choose": "Choose…",
+      "optional": "{label} (optional)",
+      "fields": {
+        "title": "Title",
+        "titleHelp": "5 to 120 characters.",
+        "description": "Description",
+        "price": "Price (OMR)",
+        "priceHelp": "Up to three decimals, for example 450.500.",
+        "area_sqm": "Built-up area (m²)",
+        "land_sqm": "Plot area (m²)",
+        "beds": "Bedrooms",
+        "baths": "Bathrooms",
+        "governorate": "Governorate",
+        "wilayat": "Wilayat",
+        "area": "Area",
+        "areaNone": "No area",
+        "address": "Address",
+        "addressHelp": "We find the spot from this address.",
+        "title_deed_number": "Title deed number",
+        "deedHelp": "Typed once. It is never saved in this browser.",
+        "deedOptional": "Only if the deed number changes. Leave it empty to keep it.",
+        "unit_ref": "Unit, flat or shop",
+        "unitHelp": "Only when one deed covers several units."
+      },
+      "placesError": "The places could not be loaded. Reload the page to try again.",
+      "pin": {
+        "heading": "Map pin",
+        "lat": "Latitude",
+        "lng": "Longitude",
+        "mapLabel": "Map of the location",
+        "mapHint": "Click the map to place the pin, or type the coordinates.",
+        "skip": "Can't set a pin? Type the address instead",
+        "use": "Use the map pin instead"
+      },
+      "documentsBody": "Upload the owner's authorisation letter or the title deed in your name. One is enough.",
+      "review": {
+        "edit": "Edit {section}",
+        "deedEntered": "Entered",
+        "deedKept": "Not changed",
+        "place": "Place",
+        "documents": "Documents",
+        "none": "None"
+      },
+      "problems": {
+        "choose": "Choose one.",
+        "title": "Use 5 to 120 characters.",
+        "description": "Add a description of up to 5,000 characters.",
+        "price": "Enter a price above zero, with up to three decimals.",
+        "size": "Enter a whole number of square metres.",
+        "rooms": "Enter a number from 0 to 20.",
+        "pin": "Set the pin on the map, or type the address.",
+        "pinOnly": "Set the pin on the map, or type its coordinates.",
+        "address": "Enter an address of 3 to 200 characters.",
+        "deed": "Enter the deed number: 6 to 20 letters and digits.",
+        "unit": "Use up to 40 characters.",
+        "documents": "Upload at least one document.",
+        "uploading": "Wait until the document is uploaded.",
+        "uploadFailed": "A file was not uploaded. Edit the documents to try again, or send without it.",
+        "deedFile": "Add your title deed",
+        "photoId": "Add your photo ID",
+        "fee": "Accept the fee to send your home for review"
+      },
+      "refusals": {
+        "duplicate": "A listing with this deed and unit already exists.",
+        "invalidDeed": "That deed number is not valid. Check it and try again.",
+        "documentGone": "A document is no longer available. Upload it again.",
+        "invalid": "This was not accepted. Check it and try again."
+      },
+      "duplicateLink": "Open my listings",
+      "summaryTitle": "Some details were not accepted. Fix them and send again:",
+      "sendProblems": {
+        "roleNotApproved": "Your account is not approved to list yet.",
+        "rateLimited": "Too many listings this hour. Try again later.",
+        "network": "We could not reach Aqarati. Check your connection and send again; it will not be listed twice.",
+        "generic": "Something went wrong. Try again.",
+        "changeSetOpen": "A change is already in review. You can send another once it is decided.",
+        "notEditable": "This listing cannot be changed now.",
+        "stale": "This listing changed elsewhere. It has been read again; check it and try once more.",
+        "ownerReviewPending": "Your first sale is still being checked. You can list another once it is approved.",
+        "editNetwork": "We could not reach Aqarati. Check your connection and try again.",
+        "editRate": "Too many changes in a short time. Try again in a few minutes."
+      },
+      "verificationLink": "Check verification",
+      "created": "Your listing was sent for review.",
+      "createdNext": "A reviewer needs at least 3 photos to approve it. Add them in the Aqarati app.",
+      "openListing": "Open the listing",
+      "edit": {
+        "liveBanner": "Changes go live after review. Buyers see the current version until it is approved.",
+        "directNote": "Changes made with Edit save straight away. Resubmit when everything is fixed.",
+        "liveTitle": "Live now",
+        "liveNow": "Goes live now",
+        "toReview": "Goes to review",
+        "save": "Save changes",
+        "saving": "Saving…",
+        "saved": "Saved",
+        "sentForReview": "Sent for review. Buyers see the current version until it is approved.",
+        "nothingChanged": "Nothing has changed yet",
+        "locked": "This listing cannot be changed now.",
+        "lockedInReview": "This listing is in review and cannot be changed now.",
+        "lockedEnded": "This listing has ended and can no longer be changed.",
+        "lockedExpired": "This listing has expired. Renew it to change it.",
+        "changeOpen": "A change is already in review. You can send another once it is decided."
+      }
+    }
+  },
+  "calendar": {
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "weekRange": "{start} – {end}",
+    "timeRange": "{start} – {end}",
+    "noTimes": "No times"
+  },
+  "suspended": {
+    "title": "Access restricted",
+    "body": "Your account is restricted. You have been signed out on this device. If you think this is a mistake, contact support.",
+    "ok": "OK"
+  },
+  "onboarding": {
+    "picker": {
+      "title": "What brings you to Aqarati?",
+      "subtitle": "Choose your main purpose to personalise your experience.",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in"
+    },
+    "purposes": {
+      "user_to_shop": {
+        "title": "User to Shop",
+        "description": "Browse, discover and use Aqarati as a buyer.",
+        "subtitle": "Find your place in Oman."
+      },
+      "real_estate_agent": {
+        "title": "Real estate agent",
+        "description": "Join Aqarati as a licensed real estate agent.",
+        "subtitle": "Build trust around every property you represent."
+      },
+      "construction_company": {
+        "title": "Construction company",
+        "description": "Register your construction business on Aqarati.",
+        "subtitle": "Put your company where Oman builds."
+      },
+      "development_company": {
+        "title": "Property development company",
+        "description": "Present your development company and projects.",
+        "subtitle": "Bring your developments into a trusted property ecosystem."
+      },
+      "architecture_firm": {
+        "title": "Building architecture",
+        "description": "Register your architecture firm on Aqarati.",
+        "subtitle": "Let your practice be discovered."
+      },
+      "interior_exterior_design": {
+        "title": "Interior & exterior design",
+        "description": "Register your design firm on Aqarati.",
+        "subtitle": "Show the work behind the spaces."
+      }
+    },
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "phone": "Mobile number",
+      "phoneHint": "An Omani mobile number: 8 digits, for example 9123 4567.",
+      "email": "Email",
+      "companyEmail": "Company email",
+      "companyEmailHelp": "This is the email you will sign in with.",
+      "password": "Password",
+      "retype": "Retype password",
+      "passwordRules": "At least 8 characters, one capital letter and one number.",
+      "agencyName": "Agency / brokerage name",
+      "companyDetails": "Company details",
+      "companyName": "Company name",
+      "addressTitle": "Company address",
+      "addressOptionalTitle": "Company address (optional)",
+      "governorate": "Governorate",
+      "wilayat": "Wilayat",
+      "area": "Area (optional)",
+      "areaNone": "No area",
+      "choose": "Choose",
+      "addressLine": "Address line",
+      "crNumber": "CR number (optional, needed later for verification)",
+      "licenceNumber": "Licence number (optional, needed later for verification)",
+      "serviceType": "Service type",
+      "serviceTypes": {
+        "interior": "Interior",
+        "exterior": "Exterior",
+        "both": "Both"
+      },
+      "locationsError": "We couldn't load Oman's locations.",
+      "docsLater": "You will upload your documents after your phone is verified.",
+      "consentBefore": "I agree to the ",
+      "consentTerms": "Terms & Conditions",
+      "consentBetween": " and the ",
+      "consentPrivacy": "Privacy Policy",
+      "consentAfter": ".",
+      "create": "Create account",
+      "creating": "Creating your account…",
+      "retry": "Try again",
+      "signIn": "Sign in",
+      "forgot": "Forgot password",
+      "socialSubtitle": "Check your name, then add your mobile number.",
+      "phoneStart": "Omani mobile numbers start with 7 or 9.",
+      "phoneCount": "{count} of 8 digits",
+      "phoneDone": "8 digits, looks good.",
+      "rulesTitle": "Your password needs",
+      "ruleLength": "At least 8 characters",
+      "ruleUpper": "One capital letter (A to Z)",
+      "ruleNumber": "One number (0 to 9)",
+      "ruleMatch": "The passwords match.",
+      "ruleMismatch": "The passwords do not match yet."
+    },
+    "errors": {
+      "nameRequired": "Enter a name.",
+      "nameTooLong": "Use 60 characters or fewer.",
+      "nameInvalid": "Remove the special characters.",
+      "emailInvalid": "Enter a valid email address.",
+      "emailMismatch": "Use the email address the invitation was sent to.",
+      "phoneInvalid": "Enter an Omani number: +968 and 8 digits.",
+      "passwordTooShort": "At least 8 characters.",
+      "passwordNeedsUppercase": "Add at least one capital letter.",
+      "passwordNeedsNumber": "Add at least one number.",
+      "passwordTooCommon": "This password is too common.",
+      "passwordMismatch": "Passwords do not match.",
+      "consentRequired": "Agree to the Terms & Conditions and the Privacy Policy to continue.",
+      "agencyNameRequired": "Enter the agency or brokerage name.",
+      "companyNameRequired": "Enter the company name.",
+      "orgNameLength": "Use 2 to 120 characters.",
+      "crNumber": "Use 5 to 10 digits.",
+      "licenceNumber": "Use 3 to 30 letters, digits, / or -.",
+      "addressLineRequired": "Enter the address.",
+      "addressLineTooLong": "Use 200 characters or fewer.",
+      "wilayatRequired": "Choose the wilayat.",
+      "serviceTypeRequired": "Choose a service type.",
+      "fieldRequired": "This field is required.",
+      "fieldInvalid": "Check this field.",
+      "wilayatAreaMismatch": "This area is not in the selected wilayat."
+    },
+    "problems": {
+      "cannotCreate": "We couldn't create an account with these details. Try signing in instead.",
+      "conflict": "We couldn't create an account with these details. Sign in, reset your password, or use a different email.",
+      "updateApp": "Aqarati has been updated. Reload the page to continue.",
+      "rateLimited": "Too many attempts. Try again later.",
+      "network": "We couldn't reach Aqarati. Check your connection and try again.",
+      "validation": "Please check the highlighted fields.",
+      "generic": "Something went wrong. Try again.",
+      "blocklist": "We couldn't check your password. Check your connection and try again.",
+      "unavailable": "Sign-up is not available right now. Try again later.",
+      "providerNotAllowed": "Business accounts sign in with an email and password. To sign up for this role, use your email and a password instead of Google or Apple."
+    },
+    "otp": {
+      "title": "Verify your phone",
+      "sending": "Sending your code…",
+      "sentWhatsApp": "We sent a 6-digit code to WhatsApp on {phone}.",
+      "sentSms": "We sent a 6-digit code to {phone}.",
+      "smsFallback": "We sent the code by SMS instead.",
+      "codeLabel": "Verification code",
+      "verify": "Verify & continue",
+      "verifying": "Verifying…",
+      "resend": "Resend code",
+      "resendIn": "Resend in {time}",
+      "expiresIn": "The code is valid for {time}.",
+      "invalid": "The code is not correct or has expired.",
+      "tooManyWrong": "Too many wrong codes. Request a new code.",
+      "limitReached": "You've asked for too many codes. Try again in {time}.",
+      "rateLimited": "Too many attempts. Try again later.",
+      "unavailable": "We can't send a code right now. Try again in a few minutes.",
+      "network": "No connection. Check your internet and try again.",
+      "generic": "Something went wrong. Try again.",
+      "transferTitle": "Move this number to your account?",
+      "transferBody": "This number is linked to another Aqarati account. If it is now yours, confirm to move it to this account. The other account will be asked to verify a new number.",
+      "transferConfirm": "Move the number",
+      "transferCancel": "Cancel",
+      "seconds": {
+        "zero": "{count} seconds",
+        "one": "{count} second",
+        "two": "{count} seconds",
+        "few": "{count} seconds",
+        "many": "{count} seconds",
+        "other": "{count} seconds"
+      },
+      "minutes": {
+        "zero": "{count} minutes",
+        "one": "{count} minute",
+        "two": "{count} minutes",
+        "few": "{count} minutes",
+        "many": "{count} minutes",
+        "other": "{count} minutes"
+      }
+    },
+    "forgot": {
+      "title": "Forgot your password?",
+      "body": "Enter your email and we will send a reset link if an account exists.",
+      "email": "Email",
+      "send": "Send reset link",
+      "sending": "Sending…",
+      "sent": "If an account exists for that address, a reset link is on its way.",
+      "differentEmail": "Use a different email",
+      "backToSignIn": "Back to sign in",
+      "emailInvalid": "Enter a valid email address.",
+      "rateLimited": "Too many attempts. Try again later.",
+      "network": "No connection. Check your internet and try again."
+    },
+    "invite": {
+      "title": "You're invited to join Aqarati",
+      "subtitle": "Create your login to join as a maintenance provider.",
+      "companyHeading": "Invited company",
+      "services": "Services: {list}",
+      "sentTo": "Invitation sent to {hint}",
+      "emailLabel": "Invited email address",
+      "emailHelp": "You sign in with this address.",
+      "companyDetails": "Company details (optional)",
+      "docsNext": "Next you confirm your phone, then upload your CR certificate and municipal licence.",
+      "accept": "Accept invitation",
+      "invalidTitle": "Invitation not valid",
+      "invalidBody": "This invitation link is no longer valid. Ask Aqarati for a new one.",
+      "backToStart": "Back to start",
+      "loading": "Loading the invitation…",
+      "loadError": "We couldn't load this invitation. Check your connection and try again.",
+      "retryIn": "Try again in {time}",
+      "signedInTitle": "Sign out to accept this invitation",
+      "signedInBody": "This invitation creates a new account. Sign out of this one first.",
+      "signOut": "Sign out",
+      "categories": {
+        "plumber": "Plumber",
+        "pool": "Pool",
+        "ac": "AC",
+        "kitchen": "Kitchen"
+      },
+      "listSeparator": ", "
+    },
+    "next": {
+      "homeTitle": "Welcome to Aqarati",
+      "homeBody": "Your account is ready."
+    },
+    "split": {
+      "headline": "Join Oman’s Real Estate Platform",
+      "lead": "Create your account to buy, rent, invest, and connect with trusted professionals across Oman.",
+      "title": "Create Your Account",
+      "subtitle": "Get started with AQARATI",
+      "change": "Change account type",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "benefits": {
+        "explore": {
+          "title": "Explore Properties",
+          "text": "Villas, apartments, land and more"
+        },
+        "connect": {
+          "title": "Connect with Professionals",
+          "text": "Agents, developers and service providers"
+        },
+        "manage": {
+          "title": "Manage with Ease",
+          "text": "Follow your enquiries and viewings in one place"
+        }
+      },
+      "phone": {
+        "headline": "One quick step to confirm it’s you",
+        "lead": "We send a 6-digit code to your mobile number by WhatsApp or SMS to confirm your account."
+      },
+      "signIn": {
+        "headline": "Welcome back to AQARATI",
+        "lead": "Sign in to continue your search, messages and viewings."
+      }
+    }
+  },
+  "documents": {
+    "hint": "PDF, JPG or PNG, up to 10 MB.",
+    "drop": "Drag a file here, or",
+    "choose": "Choose file",
+    "replace": "Replace file",
+    "required": "Required",
+    "expiry": "Expiry date",
+    "expiryHint": "Add the expiry date before you choose the file.",
+    "progress": "Uploading… {percent}%",
+    "processing": "Checking the file…",
+    "retrying": "Retrying…",
+    "progressLabel": "Upload progress",
+    "retry": "Retry",
+    "notUploaded": "Not uploaded",
+    "reason": "Reason: {reason}",
+    "expires": "Expires {date}",
+    "states": {
+      "uploaded": "Received",
+      "pending_review": "Under review",
+      "approved": "Verified",
+      "rejected": "Needs update",
+      "replaced": "Replaced",
+      "expired": "Expired",
+      "deleted": "Deleted"
+    },
+    "errors": {
+      "tooLarge": "This file is larger than 10 MB.",
+      "wrongType": "Use a PDF, JPG or PNG file.",
+      "infected": "This file could not be accepted. Upload a different copy.",
+      "paused": "Uploads are paused for a moment. Try again shortly.",
+      "notReplaceable": "This document can’t be replaced right now.",
+      "notReplaceableApproved": "This document is already approved.",
+      "notReplaceableUnderReview": "This document is under review and can’t be replaced yet.",
+      "rateLimited": "Too many uploads. Wait a moment, then try again.",
+      "expiryMissing": "Add the expiry date first.",
+      "generic": "Something went wrong."
+    },
+    "types": {
+      "photo_id": "Photo ID",
+      "agent_licence": "Agent licence",
+      "supporting": "Supporting document",
+      "cr_certificate": "Commercial registration certificate",
+      "municipal_licence": "Municipal licence",
+      "activity_licence": "Activity licence",
+      "developer_licence": "Developer licence",
+      "corporate_registration": "Corporate registration",
+      "title_deed": "Title deed",
+      "owner_authorisation": "Owner authorisation",
+      "trade_licence": "Trade licence",
+      "reviewer_evidence": "Review evidence"
+    },
+    "descriptions": {
+      "photo_id": "A clear photo of your valid ID.",
+      "agent_licence": "Your current real estate agent licence.",
+      "supporting": "Any document that supports your application.",
+      "cr_certificate": "Your commercial registration certificate.",
+      "municipal_licence": "Your current municipal licence.",
+      "activity_licence": "The licence(s) covering your activities.",
+      "developer_licence": "Your property developer licence.",
+      "corporate_registration": "Your official corporate registration."
+    },
+    "reasons": {
+      "DOC_UNREADABLE": "Document unreadable",
+      "DOC_WRONG_TYPE": "Wrong document type",
+      "NAME_MISMATCH": "Name does not match",
+      "EXPIRED": "Document expired",
+      "NOT_ON_REGISTRY": "Not found on the official register",
+      "LICENCE_CATEGORY_MISMATCH": "Licence category does not match",
+      "OWNER_MISMATCH": "Owner does not match",
+      "DUPLICATE_LISTING": "Duplicate listing",
+      "PHOTOS_MISMATCH": "Photos do not match the property",
+      "CALL_FAILED": "Verification call failed",
+      "INCOMPLETE_SUBMISSION": "Incomplete submission",
+      "PORTFOLIO_NOT_OWN_WORK": "Not the company's own work",
+      "CONTACT_DETAILS_IN_PHOTO": "Contact details in a photo",
+      "LOW_QUALITY": "Low quality photo",
+      "NOT_A_PERSON_PHOTO": "Not a photo of a person",
+      "OFFENSIVE": "Offensive content",
+      "CONTACT_DETAILS": "Contact details in the text",
+      "CHAT_ABUSE": "Chat abuse",
+      "PRICE_IMPLAUSIBLE": "Price not plausible",
+      "OTHER": "Other"
+    }
+  },
+  "verification": {
+    "title": "Verification",
+    "subtitle": "Upload each document. Each one is sent and checked on its own. Our team reviews every application before your role goes live.",
+    "loadError": "We couldn’t load your verification status.",
+    "retry": "Try again",
+    "empty": "You have not applied for a business role.",
+    "roles": {
+      "agent": "Real estate agent",
+      "aqarati_broker": "Aqarati Broker",
+      "owner": "Property owner",
+      "construction": "Construction company",
+      "development": "Property development company",
+      "architecture": "Building architecture",
+      "interior_exterior": "Interior & exterior design",
+      "provider": "Maintenance provider",
+      "business": "Business account"
+    },
+    "states": {
+      "draft": "Not yet submitted.",
+      "pending_verification": "Submitted, awaiting review.",
+      "resubmission_required": "Evidence needs correction.",
+      "approved": "Active role access granted.",
+      "rejected": "Application not approved.",
+      "suspended": "Access restricted. Contact support."
+    },
+    "documentsTitle": "Your documents",
+    "nextTitle": "What happens next",
+    "fourEyes": "Development companies go through a two-step review: a reviewer first, then a senior reviewer.",
+    "uploadReady": "Upload your documents to send this role for review.",
+    "resubmitReady": "Replace the documents the reviewer asked for. Everything already approved stays as it is.",
+    "incomplete": "Upload every required document to continue.",
+    "attention": "Some documents need attention before you can submit.",
+    "submit": "Submit for review",
+    "resubmit": "Resubmit",
+    "sending": "Sending…",
+    "waiting": "We review submissions in the order they arrive. We’ll notify you.",
+    "reviewHours": "We review Sunday–Thursday, 08:00–17:00.",
+    "reapply": "You can apply again from {date}.",
+    "support": "Contact Aqarati support about this role.",
+    "sendErrors": {
+      "incomplete": "Some documents need attention before you can submit.",
+      "changed": "Your application changed meanwhile. The page shows its current state.",
+      "rateLimited": "Too many attempts. Wait a moment, then try again.",
+      "generic": "Something went wrong. Try again."
+    },
+    "progress": "{done} of {total} documents uploaded"
+  },
+  "professionals": {
+    "representativeImage": "Representative image",
+    "title": "Development & Building",
+    "lead": "Construction companies, developers, architects and designers. Every profile is reviewed before it goes live.",
+    "metaTitle": "Development & Building directory",
+    "metaDescription": "Find verified construction, development, architecture and design firms in Oman.",
+    "typesLabel": "Types of professional",
+    "types": {
+      "construction": "Construction",
+      "development": "Development",
+      "architecture": "Architecture",
+      "interior_exterior": "Interior & exterior design"
+    },
+    "typeLines": {
+      "construction": "Construction company",
+      "development": "Property developer",
+      "architecture": "Architecture firm",
+      "interior_exterior": "Interior & exterior design"
+    },
+    "serviceTypes": {
+      "interior": "Interior",
+      "exterior": "Exterior",
+      "both": "Interior and exterior"
+    },
+    "filtersTitle": "Filters",
+    "serviceType": "Service",
+    "speciality": "Speciality",
+    "governorate": "Governorate",
+    "wilayat": "Wilayat",
+    "area": "Area",
+    "any": "Any",
+    "apply": "Apply filters",
+    "clear": "Clear filters",
+    "resultsTitle": "Results",
+    "viewLabel": "View",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "viewMap": "Map",
+    "emptyTitle": "No firms found",
+    "emptyBody": "Try another type or clear the filters.",
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "loadError": "We could not load more. What you see is still here.",
+    "retry": "Try again",
+    "mapLabel": "Map of professionals",
+    "mapError": "The map could not be loaded.",
+    "mapListTitle": "Professionals in this area",
+    "mapListEmpty": "No professionals in this area.",
+    "mapUpdateError": "We could not update the results for this area.",
+    "mapMore": "There are more firms here. Zoom in to see them.",
+    "logoAlt": "{name} logo",
+    "actionsTitle": "Work with this firm",
+    "actionsHint": "Sign in to request an engagement, call or message. Contact details are never shown on public pages.",
+    "engage": "Request an engagement",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "about": "About",
+    "aboutUs": "About us",
+    "hours": "Contact hours",
+    "days": {
+      "sun": "Sunday",
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday"
+    },
+    "hoursRange": "{open} to {close}",
+    "location": "Location",
+    "address": "Address",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "openPortfolio": "Open the photos of {title}",
+    "closeGallery": "Close",
+    "map": "Map of the office",
+    "projects": "Projects",
+    "projectsEmptyTitle": "No projects yet",
+    "projectsEmptyBody": "This firm has no published project.",
+    "reviews": "Reviews",
+    "reviewsEmptyTitle": "No reviews yet",
+    "reviewsEmptyBody": "Reviews appear here once clients have rated this firm.",
+    "reviewDate": "Reviewed on {date}",
+    "edited": "Edited",
+    "report": "Report",
+    "reportReview": "Report the review by {name}",
+    "developedBy": "Developed by",
+    "builtBy": "Built by",
+    "units": "Units",
+    "unitType": "Type",
+    "unitLabel": "Label",
+    "unitBeds": "Bedrooms",
+    "unitBaths": "Bathrooms",
+    "unitSize": "Size (m²)",
+    "unitPrice": "Price",
+    "unitStatus": "Status",
+    "onRequest": "On request",
+    "allTypes": "All types",
+    "anyStatus": "Any status",
+    "unitsShown": "{count} of {total} units",
+    "unitTypes": {
+      "apartment": "Apartment",
+      "villa": "Villa",
+      "townhouse": "Townhouse",
+      "office": "Office",
+      "shop": "Shop",
+      "plot": "Plot"
+    },
+    "unitStatuses": {
+      "available": "Available",
+      "reserved": "Reserved",
+      "sold": "Sold"
+    },
+    "viewProfile": "View profile",
+    "projectDetails": "Project details",
+    "projectMap": "Map of the project",
+    "projectMeta": "{type} in {place}, by {developer}.",
+    "firmMeta": "{type} in Oman. See the profile, projects and reviews."
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "lead": "Choose a service. Only approved providers are listed.",
+    "metaTitle": "Maintenance services",
+    "metaDescription": "Find approved maintenance providers in Oman: plumbing, pools, AC and kitchens.",
+    "categoriesTitle": "Services",
+    "noCategoriesTitle": "No services yet",
+    "noCategoriesBody": "Maintenance services will appear here.",
+    "providersTitle": "{category} providers",
+    "providersLead": "Approved providers, highest rated first.",
+    "providersMetaDescription": "Approved {category} providers in Oman, with their ratings and the wilayats they serve.",
+    "allWilayats": "All wilayats",
+    "emptyTitle": "No providers here yet",
+    "emptyBody": "Try another wilayat, or all wilayats.",
+    "emptyAll": "Approved providers of this service will appear here.",
+    "allServices": "All maintenance services",
+    "mapLabel": "Map of providers",
+    "mapListTitle": "Providers in this area",
+    "mapListEmpty": "No providers in this area.",
+    "mapMore": "There are more providers here. Zoom in to see them.",
+    "services": "Services",
+    "serviceArea": "Wilayats served",
+    "serviceAreaNone": "No wilayat listed yet.",
+    "bookTitle": "Book this provider",
+    "bookHint": "Sign in to book a visit, call or message. Contact details are never shown on public pages.",
+    "book": "Book",
+    "reviewsEmptyBody": "Reviews appear here once customers have rated this provider.",
+    "providerMeta": "{categories} in Oman. See the wilayats served and the reviews."
+  },
+  "brokers": {
+    "title": "Aqarati Brokers",
+    "lead": "Sell with Aqarati’s own brokers. Every broker is approved by our team.",
+    "metaTitle": "Aqarati Brokers",
+    "metaDescription": "Sell or rent your property in Oman with Aqarati’s own approved brokers.",
+    "cardLine": "Listings: {count} · Member since {date}",
+    "emptyTitle": "No brokers yet",
+    "emptyBody": "Aqarati Brokers will appear here.",
+    "memberSince": "Member since {date}",
+    "activeListings": "Active listings: {count}",
+    "contactTitle": "Contact this broker",
+    "contactHint": "Sign in to call or message. Contact details are never shown on public pages.",
+    "reviewsEmptyBody": "Reviews appear here once clients have rated this broker.",
+    "reviewsError": "We could not load the reviews.",
+    "listingsTitle": "Listings",
+    "listingsEmptyTitle": "No listings yet",
+    "listingsEmptyBody": "This broker has no public listing right now.",
+    "brokerMeta": "Aqarati Broker in Oman. See the listings and the reviews."
+  },
+  "listing": {
+    "photos": "Photos",
+    "photo": "Photo {index} of {count}",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "galleryHint": "Use the arrow keys to see more photos.",
+    "forSale": "For sale",
+    "forRent": "For rent",
+    "invest": "Investment",
+    "verifiedListing": "Verified listing",
+    "brokerListing": "Aqarati Broker listing",
+    "ebroker": "Aqary e-Broker",
+    "location": "Location",
+    "details": "Property details",
+    "description": "Description",
+    "propertyType": "Property type",
+    "purpose": "Purpose",
+    "category": "Category",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "builtUp": "Built-up area",
+    "plot": "Plot area",
+    "sqm": "{count} m²",
+    "listedOn": "Listed on",
+    "types": {
+      "villa": "Villa",
+      "apartment": "Apartment",
+      "land": "Land",
+      "office": "Offices",
+      "shop": "Shops",
+      "building": "Building",
+      "storage": "Storage",
+      "farmhouse": "Farmhouse"
+    },
+    "categories": {
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "agriculture": "Agriculture",
+      "industrial": "Industrial"
+    },
+    "purposes": {
+      "buy": "Buy",
+      "rent": "Rent",
+      "invest": "Invest"
+    },
+    "listedBy": "Listed by",
+    "listedVia": {
+      "agent": "A real estate agent",
+      "aqarati_broker": "Aqarati Broker",
+      "ebroker": "The owner, through Aqary e-Broker"
+    },
+    "contactTitle": "Contact",
+    "contactHint": "Sign in to call, message or book a viewing. Contact details are never shown on public pages.",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "book": "Schedule a viewing",
+    "share": "Share",
+    "linkCopied": "Link copied",
+    "copyFailed": "Could not copy the link",
+    "loan": "Calculate instalment",
+    "map": "Map of the area",
+    "mapError": "The map could not be loaded.",
+    "sections": "Sections of this listing",
+    "similar": "Similar properties",
+    "viewAll": "View all",
+    "crumbs": "You are here"
+  },
+  "idle": {
+    "title": "Still there?",
+    "body": "For your security, you will be signed out in one minute without activity.",
+    "stay": "Stay signed in"
+  },
+  "home": {
+    "greeting": "Hello, {name}",
+    "lead": "Let's find your next place in Oman.",
+    "searchLabel": "Search properties",
+    "searchButton": "Search",
+    "verificationTitle": "Verification",
+    "verificationLink": "See your verification",
+    "servicesTitle": "Services",
+    "shortcuts": {
+      "properties": {
+        "title": "Properties",
+        "line": "Buy, rent, invest or sell"
+      },
+      "development": {
+        "title": "Development & Building",
+        "line": "Explore developer projects"
+      },
+      "maintenance": {
+        "title": "Maintenance Services",
+        "line": "Repairs and home services"
+      },
+      "loanCalculator": {
+        "title": "Loan Calculator",
+        "line": "Estimate your payments"
+      }
+    },
+    "businessTitle": "Your business",
+    "workspace": "Open your workspace",
+    "approved": "Approved",
+    "latestTitle": "New listings",
+    "latestEmpty": "No new listings right now.",
+    "latestError": "We couldn't load the new listings.",
+    "dashTitle": "Your dashboard",
+    "quickMessages": "Messages",
+    "quickMessagesLine": "Chat with agents and professionals",
+    "quickActivity": "Activity",
+    "quickActivityLine": "Viewings, bookings and reviews",
+    "quickNotifications": "Notifications",
+    "quickNotificationsLine": "Updates on your account",
+    "quickAccount": "Your account",
+    "quickAccountLine": "Profile, language and security"
+  },
+  "activity": {
+    "title": "Activity",
+    "subtitle": "Your viewings, bookings, engagements and reviews, in Muscat time.",
+    "tabs": {
+      "viewings": "Viewings",
+      "bookings": "Bookings",
+      "engagements": "Engagements",
+      "reviews": "Reviews"
+    },
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "loadError": "We couldn't load this list.",
+    "moreError": "We couldn't load more.",
+    "retry": "Try again",
+    "empty": {
+      "viewings": "When you request a viewing of a listing, it appears here.",
+      "bookings": "No maintenance bookings yet. Book a provider and follow the request here.",
+      "engagements": "When you ask a professional to work with you, the request appears here.",
+      "reviews": "Reviews you write appear here."
+    },
+    "about": "About: {name}",
+    "rating": "Rated {stars} out of 5",
+    "viewingStates": {
+      "requested": "Requested",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    },
+    "bookingStates": {
+      "requested": "Requested",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    },
+    "engagementStates": {
+      "requested": "Waiting",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "expired": "Expired"
+    },
+    "reviewStates": {
+      "pending_moderation": "Pending check",
+      "published": "Live",
+      "under_review": "Pending check",
+      "removed": "Removed"
+    },
+    "unknownState": "Updated",
+    "windows": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "visibleAfterReview": "Visible after review",
+    "editReview": "Edit",
+    "editReviewFor": "Edit your review of {name}"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Updates on your account and your applications.",
+    "bell": "Notifications",
+    "bellUnread": "Notifications, {count} unread",
+    "unread": "Unread",
+    "empty": "No notifications yet.",
+    "loadError": "We couldn't load your notifications.",
+    "loadMore": "Load more",
+    "retry": "Try again",
+    "preferencesTitle": "Notification preferences",
+    "preferencesSubtitle": "Choose how Aqarati may contact you. Some messages are always sent.",
+    "mandatory": "Security, account, verification, viewing and booking notices are always sent.",
+    "categories": {
+      "updates": "Updates",
+      "promotions": "Promotions"
+    },
+    "channels": {
+      "push": "Push",
+      "email": "Email",
+      "sms": "SMS"
+    },
+    "choice": "{category} by {channel}",
+    "saved": "Saved.",
+    "saveError": "We couldn't save that change. Try again.",
+    "preferencesError": "We couldn't load your preferences."
+  },
+  "phoneChange": {
+    "title": "Change your number",
+    "body": "We'll send a code to the new number to confirm it.",
+    "send": "Send code",
+    "same": "This is already your number.",
+    "back": "Back to your account"
+  },
+  "deleteAccount": {
+    "title": "Delete your account",
+    "subtitle": "Read what changes before you continue.",
+    "explain": "Your account will be closed now. You can ask support to restore it within 30 days. After 30 days your personal data is erased and this cannot be undone.",
+    "keep": "Keep my account",
+    "continue": "Continue",
+    "reauthTitle": "Confirm it's you",
+    "reauthBody": "Enter your password to continue.",
+    "password": "Password",
+    "confirm": "Confirm",
+    "checking": "Checking…",
+    "reauth": {
+      "wrongPassword": "The password is incorrect.",
+      "throttled": "Too many attempts. Try again later.",
+      "unavailable": "This account can't be used now. Contact support.",
+      "network": "No connection. Check your internet and try again.",
+      "generic": "Something went wrong. Try again."
+    },
+    "typeTitle": "Type {word} to confirm",
+    "word": "DELETE",
+    "confirmation": "Confirmation",
+    "confirmSubtitle": "Type the word below to confirm.",
+    "action": "Delete my account",
+    "deleting": "Deleting…",
+    "doneBody": "Your personal data will be erased on {date}. Until then you can ask support to restore your account."
+  },
+  "push": {
+    "title": "Browser notifications",
+    "body": "Get a notification in this browser when something changes, even when Aqarati is closed.",
+    "notifyMe": "Notify me",
+    "prompting": "Answer your browser's question to continue.",
+    "registering": "Turning on notifications…",
+    "granted": "Notifications are on in this browser.",
+    "denied": "Notifications are blocked for this site. To turn them on, open the site settings from the icon next to the address bar, allow notifications, then reload this page.",
+    "unsupported": "This browser can't show Aqarati notifications. On an iPhone or iPad, add Aqarati to your Home Screen first, or use another browser.",
+    "failed": "We couldn't turn on notifications. Try again.",
+    "retry": "Try again",
+    "toastLabel": "New notification",
+    "toastOpen": "Open",
+    "toastDismiss": "Dismiss"
+  },
+  "search": {
+    "title": "Search",
+    "description": "Search verified listings, companies and maintenance providers on Aqarati.",
+    "field": "Search properties, companies and providers",
+    "placeholder": "Area, property type or company name",
+    "button": "Search",
+    "prompt": "Type what you are looking for: a place, a property type or a company name.",
+    "loading": "Searching…",
+    "properties": "Properties",
+    "companies": "Companies",
+    "providers": "Providers",
+    "seeAll": "See all ({count})",
+    "professional": "Professional",
+    "provider": "Maintenance provider",
+    "professionalTypes": {
+      "construction": "Construction company",
+      "development": "Property development company",
+      "architecture": "Building architecture",
+      "interior_exterior": "Interior & exterior design"
+    },
+    "tooShort": "Type at least {min} characters.",
+    "noResults": "Nothing matches “{query}”.",
+    "rateLimited": "Too many searches. Try again in {seconds} seconds.",
+    "rateLimitedSoon": "Too many searches. Try again shortly.",
+    "error": "Search did not load.",
+    "requestId": "Request ID",
+    "retry": "Try again"
+  },
+  "loan": {
+    "title": "Loan payment",
+    "line": "Estimate your monthly loan payment.",
+    "description": "Estimate the monthly payment of a property loan in Oman. Results are indicative only.",
+    "price": "Property price",
+    "down": "Down payment",
+    "rate": "Interest rate (per year)",
+    "term": "Loan term",
+    "unitOmr": "OMR",
+    "unitPercent": "%",
+    "unitYears": "years",
+    "monthly": "Monthly payment",
+    "downAmount": "Down payment",
+    "loan": "Loan amount",
+    "interest": "Total interest",
+    "totalPaid": "Total paid over the term",
+    "hint": "Enter the numbers above and the result appears here.",
+    "notNumber": "Enter a number",
+    "note": "Fixed rate, equal monthly payments. Fees and insurance are not included.",
+    "indicative": "Indicative only",
+    "disclaimer": "Estimates only. This is not a loan offer or financial advice. Check real terms with your bank."
+  },
+  "legal": {
+    "description": "Aqarati {title}."
+  },
+  "results": {
+    "metaDescription": "Verified listings in Oman. Filter by place, price and size, and see them on the map.",
+    "titleAny": "Properties",
+    "categoryTitles": {
+      "residential": "Residential properties",
+      "commercial": "Commercial properties",
+      "agriculture": "Agricultural properties",
+      "industrial": "Industrial properties"
+    },
+    "dealTitles": {
+      "buy": "for sale",
+      "rent": "for rent",
+      "invest": "for investment"
+    },
+    "titleIn": "{title} in {place}",
+    "filtersTitle": "Filters",
+    "openFilters": "Filters",
+    "closeFilters": "Close filters",
+    "category": "Category",
+    "listingType": "Purpose",
+    "propertyType": "Property type",
+    "governorate": "Governorate",
+    "wilayat": "Wilayat",
+    "area": "Area",
+    "any": "Any",
+    "priceMin": "Minimum price (OMR)",
+    "priceMax": "Maximum price (OMR)",
+    "digitsHint": "English or Arabic digits.",
+    "beds": "Bedrooms",
+    "baths": "Bathrooms",
+    "atLeast": "{count} or more",
+    "landMin": "Minimum plot area (m²)",
+    "buildMin": "Minimum built-up area (m²)",
+    "broker": "Aqarati Broker listings only",
+    "sort": "Sort by",
+    "sorts": {
+      "newest": "Newest first",
+      "price_asc": "Price: low to high",
+      "price_desc": "Price: high to low"
+    },
+    "apply": "Apply filters",
+    "reset": "Reset filters",
+    "resultsTitle": "Results",
+    "viewLabel": "View",
+    "viewList": "Grid",
+    "viewMap": "Map",
+    "loadMore": "Load more",
+    "loading": "Loading…",
+    "loadError": "We could not load more. What you see is still here.",
+    "retry": "Try again",
+    "rateLimited": "Too many searches, try again in {seconds} s",
+    "rateLimitedSoon": "Too many searches, try again in a moment.",
+    "emptyTitle": "No properties found",
+    "emptyBody": "Try fewer filters or another area.",
+    "mapLabel": "Map of results",
+    "mapError": "The map could not be loaded. Every result is in the list.",
+    "mapUpdating": "Updating the results for this area…",
+    "mapUpdateError": "We could not update the results for this area.",
+    "mapTruncated": "There are more listings in this area. Zoom in to see them all.",
+    "clearArea": "Search everywhere, not only this map area",
+    "clusterLabel": "{count} listings",
+    "selectedTitle": "Selected on the map",
+    "closeSelected": "Close",
+    "breadcrumb": "Breadcrumb",
+    "location": "Location",
+    "propertyGroup": "Property",
+    "specs": "Specifications",
+    "areaGroup": "Area",
+    "moreFilters": "More filters",
+    "priceGroup": "Price (OMR)",
+    "clearAll": "Clear all",
+    "minShort": "Min",
+    "maxShort": "Max",
+    "mapSatellite": "Satellite view",
+    "mapStandard": "Standard map",
+    "viewDetails": "View details",
+    "mapControls": "Map options"
+  },
+  "contact": {
+    "working": "Please wait…",
+    "numberOf": "Phone number of {name}",
+    "copy": "Copy number",
+    "copied": "Number copied",
+    "copyFailed": "Could not copy the number. Select it and copy it yourself.",
+    "callNow": "Call now",
+    "openWhatsapp": "Open WhatsApp",
+    "whatsappOpened": "WhatsApp opened in a new tab.",
+    "requestId": "Request ID",
+    "problems": {
+      "own": "You can't contact your own listing or business.",
+      "gone": "This is no longer available.",
+      "rateLimited": "Too many tries. Wait a moment and try again.",
+      "unknown": "We couldn't reach Aqarati. Try again.",
+      "noContact": "No contact details are available right now.",
+      "failed": "We couldn't record your request, so no contact details are shown. Try again."
+    }
+  },
+  "booking": {
+    "title": "Book a viewing",
+    "hide": "Hide times",
+    "zone": "Times are in Muscat time (GMT+4).",
+    "pick": "Choose a time",
+    "loading": "Loading times…",
+    "loadError": "We couldn't load the free times.",
+    "retry": "Try again",
+    "empty": "No free times this week.",
+    "slot": "{day}, {time}",
+    "request": "Request this time",
+    "sending": "Sending…",
+    "chooseFirst": "Choose a time first.",
+    "requested": "Viewing requested for {day}, {time}. The host will confirm it.",
+    "seeViewing": "See the viewing",
+    "problems": {
+      "slotTaken": "Someone just took that time. The free times have been read again: choose another.",
+      "tooMany": "You already have 5 open viewing requests for this listing.",
+      "own": "You can't book a viewing of your own listing.",
+      "gone": "This listing can no longer be booked.",
+      "rateLimited": "Too many tries. Wait a moment and try again.",
+      "unknown": "We couldn't reach Aqarati. Try again: the same request is sent again.",
+      "failed": "We couldn't request this viewing. Try again."
+    }
+  },
+  "viewing": {
+    "title": "Viewing",
+    "back": "Back to activity",
+    "loading": "Loading…",
+    "loadError": "We couldn't load this viewing.",
+    "retry": "Try again",
+    "notAvailable": "This viewing is not available",
+    "notAvailableBody": "It may have been removed, or it belongs to another account.",
+    "listing": "Listing",
+    "when": "When",
+    "zone": "Muscat time (GMT+4)",
+    "state": "State",
+    "roles": {
+      "host": "Requested by",
+      "requester": "Host"
+    },
+    "phone": "Phone",
+    "call": "Call",
+    "states": {
+      "requested": "Requested",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    },
+    "actionsTitle": "Actions",
+    "noActions": "Nothing to do on this viewing now.",
+    "actions": {
+      "confirm": "Confirm",
+      "decline": "Decline",
+      "reschedule": "Reschedule",
+      "cancel": "Cancel viewing",
+      "complete": "Mark as completed"
+    },
+    "reason": "Reason (optional)",
+    "noReason": "No reason given",
+    "reasons": {
+      "changed_plans": "Plans changed",
+      "schedule_conflict": "Schedule conflict",
+      "property_unavailable": "Property not available",
+      "listing_unavailable": "Listing no longer available",
+      "other": "Other"
+    },
+    "reasonLine": "Reason: {reason}",
+    "declineTitle": "Decline this viewing?",
+    "cancelTitle": "Cancel this viewing?",
+    "rescheduleTitle": "Choose a new time",
+    "rescheduleConfirm": "Move to this time",
+    "keep": "Keep it",
+    "close": "Close",
+    "noFreeTimes": "No free times this week.",
+    "sending": "Sending…",
+    "done": {
+      "confirm": "Viewing confirmed",
+      "decline": "Viewing declined",
+      "reschedule": "Viewing moved to the new time",
+      "cancel": "Viewing cancelled",
+      "complete": "Viewing marked as completed"
+    },
+    "outcome": {
+      "requester": "Cancelled by the buyer",
+      "host": "Cancelled by the host",
+      "system": "Cancelled because the listing is no longer available",
+      "declined": "Declined by the host"
+    },
+    "problems": {
+      "changed": "This viewing changed meanwhile. It has been read again: check it and try once more.",
+      "listingUnavailable": "The listing is no longer available. The viewing has been read again.",
+      "slotStarted": "Too late to confirm: the time has started. The viewing has been read again.",
+      "slotNotEnded": "It can be marked as completed only after it ends.",
+      "slotTaken": "That time was just taken. Choose another.",
+      "notAllowed": "This is the other side's action. The viewing has been read again.",
+      "rateLimited": "Too many tries. Wait a moment and try again.",
+      "network": "We couldn't reach Aqarati. Check the viewing below before you try again.",
+      "failed": "We couldn't change this viewing. Try again."
+    }
+  },
+  "aboutUs": {
+    "titleSuffix": " — AQARATI",
+    "learnMore": "Learn more",
+    "example": "Example",
+    "nav": {
+      "statement": "Oman's property ecosystem.",
+      "explore": "Explore",
+      "company": "Company",
+      "legal": "Legal",
+      "howItWorks": "How it works",
+      "forBuyers": "For buyers",
+      "forOwners": "For owners",
+      "forProfessionals": "For professionals",
+      "verification": "Verification",
+      "aqaratiBroker": "Aqarati Broker",
+      "ecosystem": "The ecosystem",
+      "about": "About",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "sections": {
+      "hero": {
+        "overline": "Oman's property ecosystem",
+        "h1a": "Property,",
+        "h1b": "without the guesswork.",
+        "sub": "A simpler way to discover property, connect with trusted professionals, and move through the journey with confidence.",
+        "primary": "Explore Aqarati",
+        "secondary": "How it works"
+      },
+      "trust": {
+        "h": "Built around trust.",
+        "p": "Different types of verification help people understand who they're dealing with and what has been reviewed.",
+        "items": [
+          {
+            "t": "Verified people",
+            "d": "Identity reviewed by Aqarati."
+          },
+          {
+            "t": "Verified businesses",
+            "d": "Professionals who completed business verification."
+          },
+          {
+            "t": "Verified properties",
+            "d": "Listings whose documents were reviewed."
+          }
+        ],
+        "note": "Verification applies to the people, businesses and properties that complete it. Not everything on Aqarati is verified."
+      },
+      "what": {
+        "overline": "What is Aqarati",
+        "h": "More than a property listing.",
+        "statement": "Aqarati brings property discovery, trusted professionals and the wider home journey into one ecosystem.",
+        "items": [
+          {
+            "t": "Discover",
+            "d": "Find property and services."
+          },
+          {
+            "t": "Connect",
+            "d": "Enquire, communicate and arrange the next step."
+          },
+          {
+            "t": "Move forward",
+            "d": "Viewings, quotes, transactions and property services."
+          }
+        ]
+      },
+      "audiences": {
+        "h1": "One ecosystem.",
+        "h2": "Six ways to use Aqarati.",
+        "items": [
+          {
+            "title": "People looking for property",
+            "line": "Buy, rent or lease.",
+            "desc": "Search, compare, see what has been verified and connect with the right people."
+          },
+          {
+            "title": "Property owners",
+            "line": "Sell, rent or manage your property.",
+            "desc": "Present your property clearly and choose how much of the journey you handle yourself."
+          },
+          {
+            "title": "Real estate agents & brokers",
+            "line": "Upload, manage and grow your property presence.",
+            "desc": "A professional profile, your inventory and your enquiries in one place."
+          },
+          {
+            "title": "Property developers",
+            "line": "Showcase developments and available units.",
+            "desc": "Present the whole development, from masterplan to individual units."
+          },
+          {
+            "title": "Construction companies",
+            "line": "Connect property owners with the teams that build.",
+            "desc": "Show your work and receive quote requests from people ready to build."
+          },
+          {
+            "title": "Architects & interior / exterior designers",
+            "line": "Turn ideas and spaces into finished places.",
+            "desc": "A portfolio, your services and enquiries from people who need a designer."
+          }
+        ]
+      },
+      "how": {
+        "h": "How Aqarati works",
+        "p": "Five simple steps from first search to a property you can manage.",
+        "steps": [
+          {
+            "t": "Discover",
+            "d": "Find a property, professional or service."
+          },
+          {
+            "t": "Verify",
+            "d": "Understand what has been verified."
+          },
+          {
+            "t": "Connect",
+            "d": "Keep enquiries and communication within Aqarati."
+          },
+          {
+            "t": "Move forward",
+            "d": "Arrange viewings, quotes and the next step."
+          },
+          {
+            "t": "Manage",
+            "d": "Keep track of your property journey in one place."
+          }
+        ]
+      },
+      "broker": {
+        "overline": "Aqarati Broker",
+        "h": "Aqarati can handle the journey.",
+        "p": "Tell us what you need and, where the service is available, Aqarati Broker can help coordinate the next steps.",
+        "buyers": {
+          "t": "For buyers",
+          "lines": [
+            "Tell us what you're looking for.",
+            "We help identify suitable opportunities.",
+            "We help coordinate enquiries and viewings.",
+            "We help move the process forward."
+          ]
+        },
+        "owners": {
+          "t": "For owners",
+          "lines": [
+            "Tell us about your property.",
+            "We help connect relevant interest.",
+            "We help coordinate enquiries and viewings.",
+            "We help manage the journey."
+          ]
+        },
+        "cta": "About Aqarati Broker",
+        "caveat": "Aqarati Broker helps coordinate. It does not guarantee a buyer, a sale or a completed transaction.",
+        "self": {
+          "t": "You can also do it yourself.",
+          "p": "Search, enquire, arrange viewings and manage your journey yourself through Aqarati.",
+          "lines": [
+            "Search and compare at your own pace.",
+            "Send enquiries directly.",
+            "Arrange viewings yourself.",
+            "You stay in control at every step."
+          ]
+        }
+      },
+      "fee": {
+        "overline": "Pricing",
+        "h": "Simple, transparent pricing.",
+        "p": "Where the applicable Aqarati service / convenience fee applies, the rate is {rate}% of the applicable completed transaction.",
+        "notAll": "The fee does not apply to every Aqarati feature. It is not a government fee or a tax.",
+        "tx": "Transaction",
+        "feeLabel": "Aqarati service / convenience fee",
+        "result": "Fee",
+        "terms": "See applicable terms before completing a transaction."
+      },
+      "verification": {
+        "overline": "Verification",
+        "h": "Trust should be visible.",
+        "p": "Three separate kinds of verification. One does not automatically verify the others.",
+        "layers": [
+          {
+            "t": "Identity verified",
+            "d": "Identity information has been reviewed according to Aqarati's verification process."
+          },
+          {
+            "t": "Business verified",
+            "d": "A professional or business has completed Aqarati's applicable verification process."
+          },
+          {
+            "t": "Property verified",
+            "d": "A property's submitted information and documents have completed the applicable Aqarati property verification process."
+          }
+        ],
+        "process": [
+          {
+            "t": "Submit",
+            "d": "Information and documents"
+          },
+          {
+            "t": "Review",
+            "d": "Aqarati review process"
+          },
+          {
+            "t": "Decision",
+            "d": "Verified, resubmission or rejected"
+          }
+        ],
+        "privacyH": "Verification documents are not public profile content.",
+        "privacyP": "Public profiles show verification status, not private identity documents.",
+        "cta": "See how verification works"
+      },
+      "journey": {
+        "h": "From finding a place to making it yours.",
+        "p": "The property journey rarely ends with a listing. Aqarati is designed to keep the people and services around it within reach.",
+        "stops": [
+          "Find",
+          "Verify",
+          "View",
+          "Connect",
+          "Decide",
+          "Transact",
+          "Build",
+          "Design",
+          "Maintain"
+        ],
+        "landH": "From land to home",
+        "landItems": [
+          "Find land or property",
+          "Architecture",
+          "Construction",
+          "Interior / exterior design",
+          "Planning tools, where available",
+          "Maintenance",
+          "Ongoing ownership"
+        ]
+      },
+      "app": {
+        "h": "See Aqarati in action.",
+        "p": "Screens from the Aqarati app design. The website explains; the app is where it happens.",
+        "note": "Design screens shown for illustration. Content and availability in the live app may differ."
+      },
+      "why": {
+        "h": "Why Aqarati",
+        "pillars": [
+          {
+            "t": "Trust",
+            "d": "Verification helps make people and properties easier to understand."
+          },
+          {
+            "t": "Simplicity",
+            "d": "One place for the property journey."
+          },
+          {
+            "t": "People",
+            "d": "Connect users with verified professionals."
+          },
+          {
+            "t": "Oman",
+            "d": "Built around the Omani property ecosystem."
+          }
+        ],
+        "diffH": "A different way to move through property.",
+        "before": {
+          "t": "Traditionally",
+          "items": [
+            "Search in one place",
+            "Contact separately",
+            "Keep documents elsewhere",
+            "Find professionals separately",
+            "Follow up manually"
+          ]
+        },
+        "after": {
+          "t": "With Aqarati",
+          "items": [
+            "Discover",
+            "Verify",
+            "Connect",
+            "Manage",
+            "Move forward"
+          ]
+        }
+      },
+      "founder": {
+        "overline": "Why Aqarati exists",
+        "quote": "Built with a simple idea: property should feel clearer, more trusted and more connected.",
+        "name": "Talal",
+        "role": "Founder, Aqarati",
+        "line": "Building Aqarati around a simpler property journey for Oman.",
+        "aboutH": "The founder"
+      },
+      "keyCustody": {
+        "h": "Keep your keys with us — if you choose.",
+        "p": "Property owners can optionally use Aqarati key custody where the service is available.",
+        "steps": [
+          {
+            "t": "Handover",
+            "d": "You choose to hand the keys over."
+          },
+          {
+            "t": "Custody",
+            "d": "The keys are held for the property."
+          },
+          {
+            "t": "Approved viewing",
+            "d": "A viewing is approved first."
+          },
+          {
+            "t": "Return",
+            "d": "The keys come back to you."
+          }
+        ]
+      },
+      "finalCta": {
+        "h": "Your property journey starts with clarity.",
+        "p": "Discover property. Connect with people. Move forward with Aqarati.",
+        "primary": "Open Aqarati",
+        "secondary": "Learn how it works"
+      }
+    },
+    "pages": {
+      "home": {
+        "title": "AQARATI — Oman's Property Ecosystem",
+        "description": "Aqarati brings property discovery, trusted professionals and the wider home journey into one ecosystem in Oman."
+      },
+      "about": {
+        "title": "About",
+        "description": "Aqarati is being built for Oman around a simple idea: property should feel clearer, more trusted and more connected.",
+        "h1": "Why Aqarati?",
+        "lead": "Aqarati is being built for Oman around a simple idea: property should feel clearer, more trusted and more connected.",
+        "sections": [
+          {
+            "t": "Our purpose",
+            "p": "To make the property journey easier to understand, from the first search to living in and looking after a home."
+          },
+          {
+            "t": "Our approach",
+            "p": "Keep it simple. Show what has been verified. Bring the people and services around a property into one place, and let people choose how much help they want."
+          },
+          {
+            "t": "Trust",
+            "p": "Verification of people, businesses and properties is designed to make it clearer who you are dealing with and what has been reviewed. We are careful not to claim more than a verification means."
+          },
+          {
+            "t": "The ecosystem",
+            "p": "People looking for property, owners, agents, developers, construction companies, architects, designers and maintenance professionals, all in one ecosystem."
+          },
+          {
+            "t": "Oman",
+            "p": "Aqarati is built around the Omani property ecosystem, in English and Arabic, from the start."
+          },
+          {
+            "t": "The future",
+            "p": "Aqarati is still being built. Some services described on this website will roll out over time, and we will say clearly which are available."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "How it works",
+        "description": "Five simple steps: discover, verify, connect, move forward and manage, all within Aqarati.",
+        "h1": "How Aqarati works",
+        "lead": "Whether you are looking, selling, building or designing, the journey follows the same five steps.",
+        "choose": "Two ways to move forward"
+      },
+      "verification": {
+        "title": "Verification",
+        "description": "How Aqarati verification works: identity, business and property verification, what each means and what it does not.",
+        "h1": "Trust should be visible.",
+        "lead": "Verification helps people understand who they are dealing with and what has been reviewed.",
+        "whyH": "Why verification matters",
+        "whyP": "Property decisions are big decisions. Seeing a clear status next to a person, business or property makes it easier to know what to ask and what has already been checked.",
+        "basicsH": "What we ask for",
+        "basics": [
+          "Email verification",
+          "Phone verification",
+          "Citizen or resident status",
+          "Passport upload"
+        ],
+        "basicsNote": "The Aqarati app guides you through these steps. The website does not collect verification documents.",
+        "statesH": "Verification states",
+        "states": [
+          {
+            "t": "Not started",
+            "d": "No verification has been submitted."
+          },
+          {
+            "t": "Pending",
+            "d": "Submitted and waiting for review."
+          },
+          {
+            "t": "Verified",
+            "d": "The review was completed successfully."
+          },
+          {
+            "t": "Resubmission needed",
+            "d": "More or corrected information is needed."
+          },
+          {
+            "t": "Rejected",
+            "d": "The submission did not meet the requirements."
+          }
+        ],
+        "notH": "What verification does not mean",
+        "not": [
+          "It does not mean that one verification covers everything. Identity, business and property verification are separate.",
+          "It is not a guarantee of a transaction, a price or a result.",
+          "It is not an endorsement by any government body.",
+          "Not every person, business or property on Aqarati is verified."
+        ]
+      },
+      "aqaratiBroker": {
+        "title": "Aqarati Broker",
+        "description": "Where the service is available, Aqarati Broker helps coordinate enquiries, viewings and next steps for buyers and owners.",
+        "h1": "Aqarati can handle the journey.",
+        "whatH": "What Aqarati Broker is",
+        "whatP": "Aqarati Broker is a service, where available, that helps coordinate the steps of a property journey for people who would rather not manage every step themselves.",
+        "compareH": "Broker or self-managed",
+        "colBroker": "With Aqarati Broker",
+        "colSelf": "Self-managed",
+        "rows": [
+          {
+            "topic": "Searching",
+            "broker": "We help identify suitable opportunities",
+            "self": "You search and compare"
+          },
+          {
+            "topic": "Enquiries",
+            "broker": "We help coordinate them",
+            "self": "You send and answer them"
+          },
+          {
+            "topic": "Viewings",
+            "broker": "We help coordinate them",
+            "self": "You arrange them"
+          },
+          {
+            "topic": "Control",
+            "broker": "You decide each step",
+            "self": "You decide each step"
+          }
+        ],
+        "feeH": "Fees where applicable",
+        "journeyH": "The journey",
+        "journey": [
+          {
+            "t": "You",
+            "d": "Tell us what you need."
+          },
+          {
+            "t": "Aqarati",
+            "d": "Where available, we help coordinate."
+          },
+          {
+            "t": "Property",
+            "d": "Suitable opportunities come into view."
+          },
+          {
+            "t": "Enquiry",
+            "d": "Questions stay within Aqarati."
+          },
+          {
+            "t": "Viewing",
+            "d": "Arranged and coordinated."
+          },
+          {
+            "t": "Next step",
+            "d": "You decide how to move forward."
+          }
+        ]
+      },
+      "ecosystem": {
+        "title": "The ecosystem",
+        "description": "The Aqarati ecosystem: people, property, verification, connection and the wider journey from finding a place to maintaining it.",
+        "h1": "Oman. Property. People. Trust.",
+        "lead": "Aqarati is an ecosystem, not only a list of properties. This is how the pieces fit together.",
+        "flow": [
+          {
+            "t": "Find property",
+            "d": "Buy or rent."
+          },
+          {
+            "t": "Work with property",
+            "d": "Own, sell or rent out."
+          },
+          {
+            "t": "Verification",
+            "d": "People, businesses and properties."
+          },
+          {
+            "t": "Connection",
+            "d": "Enquiries, messages, viewings."
+          },
+          {
+            "t": "Aqarati Broker",
+            "d": "Help coordinating, where available."
+          },
+          {
+            "t": "View, decide, transact",
+            "d": "Move forward with confidence."
+          },
+          {
+            "t": "Build and design",
+            "d": "Architects, builders, designers."
+          },
+          {
+            "t": "Maintain",
+            "d": "Property services over time."
+          },
+          {
+            "t": "My home",
+            "d": "Keep the journey in one place."
+          }
+        ],
+        "mapRoot": "Aqarati",
+        "mapHome": "Property / Home journey",
+        "mapRoles": [
+          "Buyer",
+          "Owner",
+          "Agent",
+          "Developer",
+          "Construction",
+          "Design",
+          "Maintenance"
+        ]
+      },
+      "faq": {
+        "title": "FAQ",
+        "description": "Answers to common questions about Aqarati, verification, Aqarati Broker, fees and privacy.",
+        "h1": "Questions, answered.",
+        "lead": "If you can't find what you need, get in touch.",
+        "categories": [
+          {
+            "t": "General",
+            "qs": [
+              {
+                "q": "What is Aqarati?",
+                "a": "Aqarati is an Oman-focused property ecosystem. It connects people looking for property, owners, real estate professionals, developers, construction companies, architects, designers and maintenance professionals."
+              },
+              {
+                "q": "Who can use Aqarati?",
+                "a": "Anyone looking for property, owning property, or offering a property-related professional service."
+              },
+              {
+                "q": "Can I browse without an account?",
+                "a": "Some browsing may be available without an account. Actions such as saving properties, sending enquiries or listing a property may need one. The app shows what is needed at each step."
+              }
+            ]
+          },
+          {
+            "t": "Buyers",
+            "qs": [
+              {
+                "q": "Can I manage everything myself?",
+                "a": "Yes. You can search, enquire, arrange viewings and manage your journey yourself through Aqarati."
+              }
+            ]
+          },
+          {
+            "t": "Owners",
+            "qs": [
+              {
+                "q": "Can I upload a property?",
+                "a": "Yes. Owners can add a property with photos and details, and can submit it for property verification."
+              },
+              {
+                "q": "Do I have to use Aqarati Broker?",
+                "a": "No. Aqarati Broker is optional, where available. You can manage your property yourself."
+              }
+            ]
+          },
+          {
+            "t": "Professionals",
+            "qs": [
+              {
+                "q": "Can businesses create professional profiles?",
+                "a": "Yes. Agents, developers, construction companies, architects, designers and maintenance professionals can create a business profile and complete business verification."
+              }
+            ]
+          },
+          {
+            "t": "Verification",
+            "qs": [
+              {
+                "q": "How does verification work?",
+                "a": "You submit information and documents, Aqarati reviews them, and the result is a decision: verified, resubmission needed, or rejected."
+              },
+              {
+                "q": "What is property verification?",
+                "a": "It means a property's submitted information and documents have completed the applicable Aqarati property verification process. It is separate from identity and business verification."
+              },
+              {
+                "q": "What happens to verification documents?",
+                "a": "Verification documents are not public profile content. Public profiles show verification status, not private identity documents. See the Privacy page for details."
+              }
+            ]
+          },
+          {
+            "t": "Aqarati Broker",
+            "qs": [
+              {
+                "q": "What is Aqarati Broker?",
+                "a": "Where the service is available, Aqarati Broker helps coordinate enquiries, viewings and next steps for buyers and owners. It helps; it does not guarantee a buyer, a sale or a completed transaction."
+              }
+            ]
+          },
+          {
+            "t": "Payments & fees",
+            "qs": [
+              {
+                "q": "What does the {rate}% fee mean?",
+                "a": "Where the applicable Aqarati service / convenience fee applies, the rate is {rate}% of the applicable completed transaction. It does not apply to every feature, and it is not a government fee or a tax. See the applicable terms before completing a transaction."
+              }
+            ]
+          },
+          {
+            "t": "Privacy",
+            "qs": [
+              {
+                "q": "Where can I read the privacy policy?",
+                "a": "On the Privacy page, linked from the footer of every page."
+              }
+            ]
+          }
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Get in touch with Aqarati for general, property, professional, business or technical enquiries.",
+        "h1": "Let's talk.",
+        "lead": "Tell us what you need and choose the topic that fits best.",
+        "direct": "Or write to us directly:"
+      },
+      "forBuyers": {
+        "title": "For buyers",
+        "description": "Search properties, compare options, explore locations and connect through Aqarati.",
+        "overline": "For buyers, renters and tenants",
+        "h1": "Looking for your next place?",
+        "lead": "Search properties, compare options, explore locations and connect through Aqarati.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Search",
+            "d": "Look for property by location and what matters to you."
+          },
+          {
+            "t": "Property types",
+            "d": "Villas, apartments, land, commercial and more."
+          },
+          {
+            "t": "Buy, rent or lease",
+            "d": "Choose the way you want to move."
+          },
+          {
+            "t": "Verified properties",
+            "d": "See which listings have completed property verification."
+          },
+          {
+            "t": "Nearby places",
+            "d": "Understand the area around a property."
+          },
+          {
+            "t": "Saved properties",
+            "d": "Keep the ones you like in one place."
+          },
+          {
+            "t": "Viewings",
+            "d": "Arrange a time to see a property."
+          },
+          {
+            "t": "Enquiries",
+            "d": "Ask questions and keep the conversation in Aqarati."
+          },
+          {
+            "t": "Aqarati Broker",
+            "d": "Where available, get help coordinating the next steps."
+          },
+          {
+            "t": "Self-managed",
+            "d": "Or do it all yourself. You stay in control."
+          }
+        ],
+        "appLabel": "Search results in the app",
+        "cta": "Explore Aqarati"
+      },
+      "forPropertyOwners": {
+        "title": "For property owners",
+        "description": "Add your property, verify it and choose how much of the journey you handle yourself.",
+        "overline": "For property owners",
+        "h1": "Your property deserves more than a listing.",
+        "lead": "Present your property clearly, verify it, and decide whether you manage the journey yourself or ask Aqarati Broker to help coordinate it.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Add a property",
+            "d": "Create a listing step by step."
+          },
+          {
+            "t": "Upload photos",
+            "d": "Show the property at its best."
+          },
+          {
+            "t": "Property details",
+            "d": "Describe size, rooms, features and price."
+          },
+          {
+            "t": "Property verification",
+            "d": "Submit documents for review so people can see the status."
+          },
+          {
+            "t": "Aqarati Broker",
+            "d": "Where available, ask for help coordinating interest and viewings."
+          },
+          {
+            "t": "Self-managed",
+            "d": "Or handle enquiries and viewings yourself."
+          },
+          {
+            "t": "Enquiries",
+            "d": "See who is interested and respond."
+          },
+          {
+            "t": "Viewings",
+            "d": "Set availability and manage requests."
+          },
+          {
+            "t": "Key custody",
+            "d": "Where the service is offered, arrange how keys are held for viewings."
+          },
+          {
+            "t": "Property journey & documents",
+            "d": "Keep track of the property and related documents."
+          }
+        ],
+        "appLabel": "Verification centre in the app",
+        "cta": "List your property"
+      },
+      "forAgents": {
+        "title": "For agents & brokers",
+        "description": "Manage your property presence on Aqarati: listings, enquiries, viewings and a verified professional profile.",
+        "overline": "For real estate agents & brokers",
+        "h1": "Manage your property presence on Aqarati.",
+        "lead": "A professional profile, your inventory and your enquiries in one place.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Upload properties",
+            "d": "Add listings with photos and details."
+          },
+          {
+            "t": "Manage inventory",
+            "d": "Keep your listings organised and up to date."
+          },
+          {
+            "t": "Manage enquiries",
+            "d": "Respond to interested people in one inbox."
+          },
+          {
+            "t": "Viewings",
+            "d": "Coordinate viewing requests."
+          },
+          {
+            "t": "Professional profile",
+            "d": "Introduce yourself and your services."
+          },
+          {
+            "t": "Business verification",
+            "d": "Complete business verification so people can see your status."
+          },
+          {
+            "t": "Property verification",
+            "d": "Submit listings for property verification."
+          },
+          {
+            "t": "Portfolio",
+            "d": "Show the properties you have worked with."
+          },
+          {
+            "t": "Messages",
+            "d": "Keep conversations within Aqarati."
+          }
+        ],
+        "appLabel": "Home screen in the app",
+        "cta": "Join Aqarati"
+      },
+      "forDevelopers": {
+        "title": "For property developers",
+        "description": "Show the whole development on Aqarati: masterplan, units, availability, amenities and gallery.",
+        "overline": "For property developers",
+        "h1": "Show the whole development.",
+        "lead": "Present a development the way it deserves, from masterplan to individual units.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Development profile",
+            "d": "Tell the story of the development."
+          },
+          {
+            "t": "Masterplan",
+            "d": "Show how the development fits together."
+          },
+          {
+            "t": "Units",
+            "d": "List the unit types on offer."
+          },
+          {
+            "t": "Availability",
+            "d": "Keep availability current."
+          },
+          {
+            "t": "Amenities",
+            "d": "Show what residents get."
+          },
+          {
+            "t": "Gallery",
+            "d": "Photography and visuals of the project."
+          },
+          {
+            "t": "Project details",
+            "d": "Timelines, location and specifications."
+          },
+          {
+            "t": "Enquiries",
+            "d": "Receive enquiries from interested people."
+          },
+          {
+            "t": "Professional verification",
+            "d": "Complete business verification."
+          }
+        ],
+        "appLabel": "Property detail in the app",
+        "cta": "Show your development"
+      },
+      "forConstruction": {
+        "title": "For construction companies",
+        "description": "Show your work and receive quote requests from people ready to build.",
+        "overline": "For construction companies",
+        "h1": "Build what comes next.",
+        "lead": "Connect with property owners who need a team to build.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Business profile",
+            "d": "Introduce your company."
+          },
+          {
+            "t": "Services",
+            "d": "List what you build and how."
+          },
+          {
+            "t": "Portfolio",
+            "d": "Show finished work."
+          },
+          {
+            "t": "Projects",
+            "d": "Feature current and completed projects."
+          },
+          {
+            "t": "Quote requests",
+            "d": "Receive requests from people ready to build."
+          },
+          {
+            "t": "Enquiries",
+            "d": "Answer questions in one place."
+          },
+          {
+            "t": "Verification",
+            "d": "Complete business verification."
+          }
+        ],
+        "appLabel": "Explore professionals in the app",
+        "cta": "Join Aqarati"
+      },
+      "forDesign": {
+        "title": "For architects & designers",
+        "description": "Show your portfolio, services and projects to people who need an architect or interior / exterior designer.",
+        "overline": "For architects & interior / exterior designers",
+        "h1": "Design spaces people want to live in.",
+        "lead": "A portfolio, your services and enquiries from people who need a designer.",
+        "itemsH": "What you can do",
+        "items": [
+          {
+            "t": "Portfolio",
+            "d": "Let your finished spaces speak."
+          },
+          {
+            "t": "Projects",
+            "d": "Feature projects in detail."
+          },
+          {
+            "t": "Services",
+            "d": "Architecture, interior and exterior design."
+          },
+          {
+            "t": "Enquiries",
+            "d": "Hear from people who need a designer."
+          },
+          {
+            "t": "Quotes",
+            "d": "Respond to quote requests."
+          },
+          {
+            "t": "Business profile",
+            "d": "A clear professional presence."
+          },
+          {
+            "t": "Verification",
+            "d": "Complete business verification."
+          }
+        ],
+        "appLabel": "A business profile in the app",
+        "cta": "Join Aqarati"
+      },
+      "forProfessionals": {
+        "title": "For professionals",
+        "description": "Aqarati connects the professionals and services that surround a property, so the journey does not stop at the listing.",
+        "overline": "For professionals",
+        "h1": "Everything around the property.",
+        "lead": "Aqarati connects the professionals and services that surround a property, so the journey does not stop at the listing.",
+        "cta": "Join Aqarati",
+        "panels": [
+          {
+            "t": "Real Estate",
+            "d": "Agents and brokers managing listings and enquiries."
+          },
+          {
+            "t": "Development",
+            "d": "Developers showing whole projects and units."
+          },
+          {
+            "t": "Construction",
+            "d": "Teams that build, with portfolios and quote requests."
+          },
+          {
+            "t": "Architecture",
+            "d": "Architects turning ideas into buildings."
+          },
+          {
+            "t": "Interior / Exterior Design",
+            "d": "Designers shaping the spaces people live in."
+          },
+          {
+            "t": "Maintenance",
+            "d": "Property-service professionals who keep homes running."
+          }
+        ],
+        "maintenanceH": "Maintenance and property services",
+        "maintenanceP": "Electrical, plumbing, air-conditioning, painting and garden care professionals can present their services and receive enquiries, with the same business verification as other professionals.",
+        "journeyH": "The professional journey",
+        "journey": [
+          "Create a business profile",
+          "Complete business verification",
+          "Show your portfolio and services",
+          "Receive enquiries and quote requests",
+          "Move forward with the people you meet"
+        ]
+      }
+    }
+  },
+  "providerBooking": {
+    "title": "Book a visit",
+    "service": "Service",
+    "date": "Day",
+    "dateHint": "From tomorrow, in Muscat time.",
+    "window": "Preferred time",
+    "windows": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "notes": "Notes (optional)",
+    "notesHint": "What needs doing? For example, two AC units to service.",
+    "notesCount": "{count} of {max} characters",
+    "confirmNote": "The provider will confirm the exact time by call.",
+    "send": "Send booking request",
+    "sending": "Sending…",
+    "needService": "Choose a service first.",
+    "needDate": "Choose a day first.",
+    "needWindow": "Choose a time first.",
+    "problems": {
+      "notInFuture": "That day has already started in Muscat. Choose a later day.",
+      "notOffered": "This provider no longer offers that service. Choose another.",
+      "notesTooLong": "The notes are too long. Shorten them and send again.",
+      "self": "You cannot book your own company.",
+      "notAllowed": "Your account cannot book right now.",
+      "gone": "This provider is no longer available.",
+      "rateLimited": "Too many requests. Try again in a few minutes.",
+      "unknown": "No answer yet. Check your connection and send again; it will not be booked twice.",
+      "failed": "We could not send the booking. Try again."
+    }
+  },
+  "bookingPage": {
+    "title": "Booking",
+    "back": "Back to Activity",
+    "loading": "Loading the booking…",
+    "loadError": "We could not load this booking",
+    "retry": "Try again",
+    "notAvailable": "This booking is no longer available",
+    "notAvailableBody": "It may belong to another account, or the link is out of date.",
+    "service": "Service",
+    "when": "Day and time",
+    "whenValue": "{day} · {window}",
+    "status": "Status",
+    "timeline": "Status timeline",
+    "steps": {
+      "requested": "Requested",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "stepDone": "done",
+    "stepCurrent": "current step",
+    "stepTodo": "to come",
+    "outcome": {
+      "requested": "Waiting for the provider. They will confirm the exact time by call.",
+      "confirmed": "The provider confirmed. They will call you about the exact time.",
+      "completed": "The provider marked this visit completed.",
+      "declined": "The provider declined this booking.",
+      "cancelledBySystem": "Cancelled: the provider is unavailable",
+      "cancelledBySystemBody": "Book another provider for this service.",
+      "cancelledByYou": "You cancelled this booking.",
+      "cancelledByOther": "The provider cancelled this booking.",
+      "unknown": "This booking was updated."
+    },
+    "providerSide": "You see this booking as the provider. Its actions are in your workspace.",
+    "requester": "Requested by {name}",
+    "notes": "Your notes",
+    "requesterNotes": "The requester's notes",
+    "viewProvider": "View provider",
+    "openWorkspace": "Open it in your workspace",
+    "cancel": "Cancel booking",
+    "cancelTitle": "Cancel this booking?",
+    "cancelBody": "The provider is told at once. This cannot be undone.",
+    "cancelConfirm": "Cancel booking",
+    "cancelKeep": "Keep booking",
+    "cancelled": "Booking cancelled.",
+    "problems": {
+      "changed": "This booking changed meanwhile. Here is how it stands now.",
+      "notAllowed": "Your account cannot cancel bookings right now.",
+      "gone": "This booking is no longer available",
+      "rateLimited": "Too many requests. Try again in a few minutes.",
+      "network": "No answer. Check the booking below before you try again.",
+      "failed": "We could not cancel the booking. Try again."
+    }
+  },
+  "engagementRequest": {
+    "title": "Request engagement",
+    "body": "Ask {name} to confirm that you work with them. They have 14 days to answer.",
+    "note": "Note (optional)",
+    "noteHint": "For example the project or the work",
+    "noteCount": "{count} of {max} characters",
+    "send": "Send request",
+    "sending": "Sending…",
+    "problems": {
+      "open": "You already have an open engagement with {name}. See it in Activity.",
+      "self": "You cannot request an engagement with your own company or one related to you.",
+      "notAllowed": "Your account cannot send requests now.",
+      "gone": "This company is no longer available.",
+      "noteTooLong": "Keep the note to 300 characters",
+      "rateLimited": "Try again in a few minutes",
+      "unknown": "We could not confirm the request was sent. Send again: it will not be sent twice.",
+      "failed": "Something went wrong. Try again."
+    }
+  },
+  "engagementPage": {
+    "title": "Engagement",
+    "back": "Back to Activity",
+    "loading": "Loading the engagement…",
+    "loadError": "We could not load this engagement",
+    "retry": "Try again",
+    "notAvailable": "This engagement is no longer available.",
+    "notAvailableBody": "It may belong to another account, or the link is out of date.",
+    "requestedOn": "Requested on",
+    "status": "Status",
+    "note": "Your note",
+    "lines": {
+      "requested": "Waiting for them to confirm, until {day}",
+      "confirmed": "Confirmed. You can review them until {day}.",
+      "confirmedClosed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "You cancelled this request.",
+      "expired": "No answer within 14 days",
+      "unknown": "This engagement was updated."
+    },
+    "viewCompany": "View company",
+    "cancel": "Cancel request",
+    "cancelTitle": "Cancel this request?",
+    "cancelBody": "{name} is told at once. This cannot be undone.",
+    "cancelConfirm": "Cancel request",
+    "cancelKeep": "Keep request",
+    "cancelled": "Request cancelled.",
+    "problems": {
+      "changed": "This engagement changed meanwhile. Here is how it stands now.",
+      "notAllowed": "Your account cannot cancel requests right now.",
+      "gone": "This engagement is no longer available.",
+      "rateLimited": "Try again in a few minutes",
+      "network": "No answer. Check the engagement below before you try again.",
+      "failed": "Something went wrong. Try again."
+    }
+  },
+  "review": {
+    "write": "Write a review",
+    "writeTitle": "Write a review",
+    "editTitle": "Edit your review",
+    "about": "About {name}",
+    "starsLabel": "Your rating",
+    "starsOf": "{value} of 5 stars",
+    "ratingNone": "Choose a rating, 1 to 5 stars",
+    "comment": "Your review",
+    "commentHint": "What went well, and what could be better?",
+    "commentCount": "{count} of {max} characters",
+    "commentShort": "At least {min} characters",
+    "checkNote": "Your review will appear after a quick check.",
+    "send": "Send review",
+    "save": "Save changes",
+    "sendAgain": "Send again",
+    "sending": "Sending…",
+    "cancelEdit": "Cancel",
+    "thanks": "Thanks, your review will appear after a quick check",
+    "saved": "Changes saved. Your review will appear after a quick check.",
+    "visibleAfterReview": "Visible after review",
+    "yours": "Your review",
+    "openYours": "See your review",
+    "edit": "Edit",
+    "edited": "Edited",
+    "writtenOn": "Written on",
+    "states": {
+      "pending_moderation": "Pending check",
+      "published": "Live",
+      "under_review": "Pending check",
+      "removed": "Removed"
+    },
+    "removedReason": "Removed by Aqarati because it did not follow the review rules.",
+    "removedBody": "A removed review cannot be changed.",
+    "pageTitle": "Your review",
+    "back": "Back to Activity",
+    "loading": "Loading your review…",
+    "loadError": "We could not load your review",
+    "retry": "Try again",
+    "notAvailable": "No longer available",
+    "notAvailableBody": "It is not listed any more, or the link is out of date.",
+    "problems": {
+      "notEligible": "You can review after a completed viewing, booking or confirmed job",
+      "self": "You cannot review your own business.",
+      "already": "You have already reviewed them. Find your review in My reviews.",
+      "changed": "This review changed since you opened it. Check it and save again.",
+      "removed": "This review was removed. A removed review cannot be changed.",
+      "notAllowed": "Your account cannot write reviews right now.",
+      "invalid": "Check the stars and your review, then send again.",
+      "gone": "This is no longer available.",
+      "rateLimited": "Too many tries. Try again in a few minutes.",
+      "unknown": "We did not get an answer. Your review is kept as it is: send it again to finish.",
+      "failed": "We could not send your review. Try again."
+    }
+  },
+  "reviewReport": {
+    "report": "Report",
+    "reportFor": "Report the review by {name}",
+    "reported": "Reported",
+    "yours": "Your review",
+    "title": "Report this review",
+    "body": "Tell us what is wrong. Our team checks every report.",
+    "reason": "Reason",
+    "reasons": {
+      "spam": "Spam or advertising",
+      "offensive": "Offensive or abusive",
+      "false": "False or misleading",
+      "personal_data": "Shares personal details",
+      "other": "Something else"
+    },
+    "needReason": "Choose a reason first.",
+    "note": "Add a note (optional)",
+    "noteCount": "{count} of {max} characters",
+    "send": "Send report",
+    "sending": "Sending…",
+    "close": "Close",
+    "doneTitle": "Thanks for telling us",
+    "doneBody": "Our team will check this review.",
+    "already": "You have already reported this review.",
+    "problems": {
+      "unknown": "We did not get an answer. Your report is kept as it is: send it again to finish.",
+      "gone": "This review is no longer shown.",
+      "notAllowed": "Your account cannot report reviews right now.",
+      "rateLimited": "Too many tries. Try again in a few minutes.",
+      "failed": "We could not send your report. Try again."
+    }
+  },
+  "chat": {
+    "title": "Messages",
+    "search": "Search conversations",
+    "loading": "Loading…",
+    "loadError": "Messages could not be loaded. Try again in a moment.",
+    "empty": "No conversations yet.",
+    "pick": "Choose a conversation to read it.",
+    "thread": "Conversation",
+    "older": "Older messages",
+    "removed": "This message was removed.",
+    "noMessages": "No messages yet.",
+    "write": "Write a message",
+    "send": "Send",
+    "sendError": "The message was not sent. Press Send to try again.",
+    "blocked": "You cannot message this person.",
+    "blockedByMe": "You blocked this person.",
+    "you": "You: ",
+    "unread": "{count} unread",
+    "back": "Back to conversations",
+    "about": "About this chat",
+    "contextTypes": {
+      "listing": "Listing",
+      "professional": "Professional",
+      "provider": "Maintenance provider",
+      "booking": "Booking",
+      "engagement": "Engagement"
+    },
+    "sending": "Sending…"
+  }
+}

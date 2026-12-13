@@ -1,0 +1,14 @@
+# Copied from packages/design-tokens by tokens/sync.mjs before dev and build
+/tokens/tokens.css
+/public/brand/aqarati-mark.svg
+/public/brand/icons/
+/public/fonts/
+# Copied from packages/password-blocklist by scripts/password-blocklist.mjs
+/public/password-blocklist/
+# Copied from apps/mobile/assets/legal by scripts/legal-texts.mjs
+/legal/
+# Next.js and Playwright output
+/.next/
+/next-env.d.ts
+/playwright-report/
+/test-results/

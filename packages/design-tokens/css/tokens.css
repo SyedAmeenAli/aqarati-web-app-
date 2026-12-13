@@ -1,0 +1,247 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-brand-primary: #825c3f;
+  --color-brand-accent: #674830;
+  --color-light-background-primary: #ede1d4;
+  --color-light-background-secondary: #ece3d7;
+  --color-light-surface-primary: #fbf7f1;
+  --color-light-surface-elevated: #fbf7f1;
+  --color-light-surface-tonal: rgba(251, 247, 241, 0.72); /** Translucent: resting fill of fields and choice tiles over background.primary. */
+  --color-light-surface-selected: #f6eadb;
+  --color-light-text-primary: #2d2823;
+  --color-light-text-secondary: #655c52;
+  --color-light-text-tertiary: #6a5f54;
+  --color-light-border-default: #c9bfb2;
+  --color-light-border-subtle: rgba(101, 92, 82, 0.2);
+  --color-light-brand-primary: #825c3f;
+  --color-light-brand-accent: #674830;
+  --color-light-on-brand: #ffffff;
+  --color-light-success: #4c6b38;
+  --color-light-warning: #8a5a1f;
+  --color-light-error: #a2402e;
+  --color-light-info: #4c6479;
+  --color-light-disabled: #b09a86;
+  --color-dark-background-primary: #1a1613;
+  --color-dark-background-secondary: #2b2622;
+  --color-dark-surface-primary: #2a231d;
+  --color-dark-surface-elevated: #2a231d;
+  --color-dark-surface-tonal: rgba(39, 32, 25, 0.72); /** Translucent: resting fill of fields and choice tiles over background.primary. */
+  --color-dark-surface-selected: #3a2e24;
+  --color-dark-text-primary: #f1e8db;
+  --color-dark-text-secondary: #c3b6a5;
+  --color-dark-text-tertiary: #9a8e82;
+  --color-dark-border-default: #615548;
+  --color-dark-border-subtle: rgba(241, 232, 219, 0.2);
+  --color-dark-brand-primary: #b98a64;
+  --color-dark-brand-accent: #d1a47f;
+  --color-dark-on-brand: #1a1613;
+  --color-dark-success: #9db98a;
+  --color-dark-warning: #d9a86a;
+  --color-dark-error: #e08a78;
+  --color-dark-info: #a4bdd1;
+  --color-dark-disabled: #6b5545;
+  --font-heading: Fraunces;
+  --font-body: 'Plus Jakarta Sans';
+  --font-arabic: 'IBM Plex Sans Arabic';
+  --type-display-large-family: Fraunces;
+  --type-display-large-size: 72px;
+  --type-display-large-line-height: 84px;
+  --type-display-large-weight: 400;
+  --type-display-family: Fraunces;
+  --type-display-size: 56px;
+  --type-display-line-height: 64px;
+  --type-display-weight: 400;
+  --type-h1-family: Fraunces;
+  --type-h1-size: 40px;
+  --type-h1-line-height: 48px;
+  --type-h1-weight: 600;
+  --type-h2-family: Fraunces;
+  --type-h2-size: 32px;
+  --type-h2-line-height: 40px;
+  --type-h2-weight: 600;
+  --type-h3-family: 'Plus Jakarta Sans';
+  --type-h3-size: 24px;
+  --type-h3-line-height: 32px;
+  --type-h3-weight: 600;
+  --type-h4-family: 'Plus Jakarta Sans';
+  --type-h4-size: 20px;
+  --type-h4-line-height: 28px;
+  --type-h4-weight: 600;
+  --type-body-large-family: 'Plus Jakarta Sans';
+  --type-body-large-size: 18px;
+  --type-body-large-line-height: 28px;
+  --type-body-large-weight: 400;
+  --type-body-family: 'Plus Jakarta Sans';
+  --type-body-size: 16px;
+  --type-body-line-height: 24px;
+  --type-body-weight: 400;
+  --type-body-small-family: 'Plus Jakarta Sans';
+  --type-body-small-size: 14px;
+  --type-body-small-line-height: 20px;
+  --type-body-small-weight: 400;
+  --type-label-large-family: 'Plus Jakarta Sans';
+  --type-label-large-size: 16px;
+  --type-label-large-line-height: 24px;
+  --type-label-large-weight: 500;
+  --type-label-family: 'Plus Jakarta Sans';
+  --type-label-size: 14px;
+  --type-label-line-height: 20px;
+  --type-label-weight: 500;
+  --type-caption-family: 'Plus Jakarta Sans';
+  --type-caption-size: 12px;
+  --type-caption-line-height: 18px;
+  --type-caption-weight: 400;
+  --type-app-display-large-family: Fraunces;
+  --type-app-display-large-size: 46px;
+  --type-app-display-large-height: 1.04; /** Line height as a multiple of the size. */
+  --type-app-display-large-weight: 400;
+  --type-app-display-large-tracking: -1.1px;
+  --type-app-display-medium-family: Fraunces;
+  --type-app-display-medium-size: 38px;
+  --type-app-display-medium-height: 1.08; /** Line height as a multiple of the size. */
+  --type-app-display-medium-weight: 400;
+  --type-app-display-medium-tracking: -0.9px;
+  --type-app-display-small-family: Fraunces;
+  --type-app-display-small-size: 32px;
+  --type-app-display-small-height: 1.12; /** Line height as a multiple of the size. */
+  --type-app-display-small-weight: 400;
+  --type-app-display-small-tracking: -0.6px;
+  --type-app-headline-large-family: Fraunces;
+  --type-app-headline-large-size: 28px;
+  --type-app-headline-large-height: 1.18; /** Line height as a multiple of the size. */
+  --type-app-headline-large-weight: 500;
+  --type-app-headline-large-tracking: -0.4px;
+  --type-app-headline-medium-family: Fraunces;
+  --type-app-headline-medium-size: 24px;
+  --type-app-headline-medium-height: 1.24; /** Line height as a multiple of the size. */
+  --type-app-headline-medium-weight: 500;
+  --type-app-headline-medium-tracking: -0.3px;
+  --type-app-headline-small-family: Fraunces;
+  --type-app-headline-small-size: 20px;
+  --type-app-headline-small-height: 1.3; /** Line height as a multiple of the size. */
+  --type-app-headline-small-weight: 500;
+  --type-app-headline-small-tracking: -0.2px;
+  --type-app-title-large-family: 'Plus Jakarta Sans';
+  --type-app-title-large-size: 18px;
+  --type-app-title-large-height: 1.35; /** Line height as a multiple of the size. */
+  --type-app-title-large-weight: 600;
+  --type-app-title-large-tracking: -0.1px;
+  --type-app-title-medium-family: 'Plus Jakarta Sans';
+  --type-app-title-medium-size: 16px;
+  --type-app-title-medium-height: 1.4; /** Line height as a multiple of the size. */
+  --type-app-title-medium-weight: 600;
+  --type-app-title-medium-tracking: 0px;
+  --type-app-title-small-family: 'Plus Jakarta Sans';
+  --type-app-title-small-size: 14px;
+  --type-app-title-small-height: 1.4; /** Line height as a multiple of the size. */
+  --type-app-title-small-weight: 600;
+  --type-app-title-small-tracking: 0px;
+  --type-app-body-large-family: 'Plus Jakarta Sans';
+  --type-app-body-large-size: 17px;
+  --type-app-body-large-height: 1.5; /** Line height as a multiple of the size. */
+  --type-app-body-large-weight: 400;
+  --type-app-body-large-tracking: 0px;
+  --type-app-body-medium-family: 'Plus Jakarta Sans';
+  --type-app-body-medium-size: 15px;
+  --type-app-body-medium-height: 1.5; /** Line height as a multiple of the size. */
+  --type-app-body-medium-weight: 400;
+  --type-app-body-medium-tracking: 0px;
+  --type-app-body-small-family: 'Plus Jakarta Sans';
+  --type-app-body-small-size: 13px;
+  --type-app-body-small-height: 1.45; /** Line height as a multiple of the size. */
+  --type-app-body-small-weight: 400;
+  --type-app-body-small-tracking: 0.05px;
+  --type-app-label-large-family: 'Plus Jakarta Sans';
+  --type-app-label-large-size: 16px;
+  --type-app-label-large-height: 1.2; /** Line height as a multiple of the size. */
+  --type-app-label-large-weight: 600;
+  --type-app-label-large-tracking: 0.1px;
+  --type-app-label-medium-family: 'Plus Jakarta Sans';
+  --type-app-label-medium-size: 13px;
+  --type-app-label-medium-height: 1.2; /** Line height as a multiple of the size. */
+  --type-app-label-medium-weight: 600;
+  --type-app-label-medium-tracking: 0.2px;
+  --type-app-label-small-family: 'Plus Jakarta Sans';
+  --type-app-label-small-size: 11px;
+  --type-app-label-small-height: 1.2; /** Line height as a multiple of the size. */
+  --type-app-label-small-weight: 600;
+  --type-app-label-small-tracking: 1.4px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-xs: 4px; /** Deprecated alias of space.1; removed in P2. */
+  --space-sm: 8px; /** Deprecated alias of space.2; removed in P2. */
+  --space-md: 12px; /** Deprecated alias of space.3; removed in P2. */
+  --space-lg: 16px; /** Deprecated alias of space.4; removed in P2. */
+  --space-xl: 24px; /** Deprecated alias of space.6; removed in P2. */
+  --space-2xl: 32px; /** Deprecated alias of space.7; removed in P2. */
+  --space-3xl: 48px; /** Deprecated alias of space.9; removed in P2. */
+  --layout-gutter: 24px;
+  --layout-max-content: 520px;
+  --radius-none: 0px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 18px; /** Deprecated alias of radius.md; withdrawn in brand.md v3, kept until the admin console moves (T88). */
+  --radius-xxl: 28px; /** Deprecated alias of radius.lg; withdrawn in brand.md v3, kept until the admin console moves (T88). */
+  --radius-hero: 28px; /** Deprecated alias of radius.lg; withdrawn in brand.md v3, kept until the admin console moves (T88). */
+  --radius-pill: 999px; /** Status pills only. */
+  --elev-0: none;
+  --elev-1: 0 1px 6px 0 rgb(45 40 35 / 0.06);
+  --elev-2: 0 6px 16px 0 rgb(45 40 35 / 0.10);
+  --elev-3: 0 10px 28px 0 rgb(45 40 35 / 0.15);
+  --control-tap: 48px;
+  --control-button: 56px;
+  --control-button-compact: 50px;
+  --control-field: 56px;
+  --icon-small: 18px;
+  --icon-medium: 22px;
+  --icon-large: 26px;
+  --icon-role: 28px;
+  --motion-micro: 110ms;
+  --motion-fast: 180ms;
+  --motion-standard: 260ms;
+  --motion-slow: 380ms;
+  --motion-page: 340ms;
+  --motion-reveal: 640ms;
+  --motion-hero: 700ms;
+  --motion-emphasis: 380ms; /** Deprecated alias of motion.duration.slow. */
+  --ease-standard: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.58, 1);
+  --ease-exit: cubic-bezier(0.42, 0, 1, 1);
+  --ease-emphasis: cubic-bezier(0.2, 0, 0, 1); /** Deprecated alias of motion.easing.emphasized. */
+  --press-button: 0.985;
+  --press-text: 0.97;
+  --press-icon: 0.92;
+  --glass-tint: 247 239 228; /** Edge: color.light.border.subtle. */
+  --glass-alpha: 0.7; /** Edge: color.light.border.subtle. */
+  --glass-border: 101 92 82; /** Edge: color.light.border.subtle. */
+  --glass-edge: 0.2; /** Edge: color.light.border.subtle. */
+  --glass-blur: 18px; /** Edge: color.light.border.subtle. */
+  --glass-saturation: 1; /** Edge: color.light.border.subtle. */
+}
+
+:root[data-theme='dark'] {
+  --elev-1: 0 2px 8px 0 rgb(0 0 0 / 0.24);
+  --elev-2: 0 6px 20px 0 rgb(0 0 0 / 0.30);
+  --elev-3: 0 12px 32px 0 rgb(0 0 0 / 0.36);
+  --glass-tint: 42 35 29; /** Edge: color.dark.border.subtle. */
+  --glass-alpha: 0.67; /** Edge: color.dark.border.subtle. */
+  --glass-border: 241 232 219; /** Edge: color.dark.border.subtle. */
+  --glass-edge: 0.2; /** Edge: color.dark.border.subtle. */
+  --glass-blur: 18px; /** Edge: color.dark.border.subtle. */
+  --glass-saturation: 1; /** Edge: color.dark.border.subtle. */
+}

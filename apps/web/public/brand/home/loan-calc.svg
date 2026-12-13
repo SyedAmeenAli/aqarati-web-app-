@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe0cc"/><stop offset="1" stop-color="#d9bf9d"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6143"/><stop offset="1" stop-color="#5e3f29"/></linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c585"/><stop offset="1" stop-color="#b98f4d"/></linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#bg)"/>
+  <g fill="none" stroke="#7a5438" stroke-opacity=".18" stroke-width="2">
+    <path d="M0 400 C120 360 200 380 320 330 S560 300 720 240"/>
+    <path d="M0 440 C140 400 240 420 360 370 S580 340 720 290"/>
+  </g>
+  <g transform="translate(250 50) rotate(-6 150 190)">
+    <rect x="0" y="0" width="300" height="380" rx="30" fill="url(#body)"/>
+    <rect x="22" y="24" width="256" height="84" rx="14" fill="#fbf5ea"/>
+    <text x="262" y="86" text-anchor="end" font-family="Georgia,serif" font-size="46" font-weight="600" fill="#5e3f29">12,450</text>
+    <g fill="#fbf5ea" fill-opacity=".92">
+      <rect x="22" y="132" width="52" height="46" rx="12"/><rect x="84" y="132" width="52" height="46" rx="12"/><rect x="146" y="132" width="52" height="46" rx="12"/>
+      <rect x="22" y="190" width="52" height="46" rx="12"/><rect x="84" y="190" width="52" height="46" rx="12"/><rect x="146" y="190" width="52" height="46" rx="12"/>
+      <rect x="22" y="248" width="52" height="46" rx="12"/><rect x="84" y="248" width="52" height="46" rx="12"/><rect x="146" y="248" width="52" height="46" rx="12"/>
+      <rect x="22" y="306" width="114" height="46" rx="12"/><rect x="146" y="306" width="52" height="46" rx="12"/>
+    </g>
+    <rect x="214" y="132" width="64" height="104" rx="12" fill="#d8b46f"/>
+    <rect x="214" y="248" width="64" height="104" rx="12" fill="#d8b46f"/>
+    <path d="M232 184h28M246 170v28" stroke="#5e3f29" stroke-width="5" stroke-linecap="round"/>
+    <path d="M232 300h28M232 312h28" stroke="#5e3f29" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(110 300)">
+    <ellipse cx="60" cy="86" rx="62" ry="16" fill="url(#coin)"/><rect x="-2" y="62" width="124" height="24" fill="url(#coin)"/>
+    <ellipse cx="60" cy="62" rx="62" ry="16" fill="#efd39a"/>
+    <ellipse cx="60" cy="48" rx="62" ry="16" fill="url(#coin)"/><rect x="-2" y="24" width="124" height="24" fill="url(#coin)"/>
+    <ellipse cx="60" cy="24" rx="62" ry="16" fill="#efd39a"/>
+    <ellipse cx="60" cy="24" rx="40" ry="9" fill="none" stroke="#b98f4d" stroke-width="3"/>
+  </g>
+  <g transform="translate(560 70)" fill="none" stroke="#7a5438" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 110 L40 70 L70 90 L120 30"/><path d="M92 30h28v28"/>
+  </g>
+</svg>

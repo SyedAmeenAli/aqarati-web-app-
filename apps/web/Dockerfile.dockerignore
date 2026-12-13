@@ -1,0 +1,22 @@
+# Context is the repository root: send only the web app, the design-token build, the common-password list and the
+# app's legal texts (Terms and Privacy, read by the build stage only).
+*
+!apps/web/
+!packages/design-tokens/css/
+!packages/design-tokens/fonts/
+!packages/design-tokens/assets/brand/aqarati-mark.svg
+!packages/design-tokens/assets/icons/aq/
+!packages/password-blocklist/assets/common-passwords.txt
+!apps/mobile/assets/legal/
+apps/web/node_modules
+apps/web/.next
+apps/web/playwright-report
+apps/web/test-results
+apps/web/tokens/tokens.css
+apps/web/public/brand
+apps/web/public/fonts
+apps/web/public/password-blocklist
+apps/web/legal
+apps/web/.env
+apps/web/.env.*
+apps/web/**/README.md
